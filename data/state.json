@@ -21,7 +21,7 @@
       "source": "河北人社网"
     },
     {
-      "error": "HTTPSConnectionPool(host='www.hebpta.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hebpta.com.cn', port=443) at 0x788aa41a0350>, 'Connection to www.hebpta.com.cn timed out. (connect timeout=25)'))",
+      "error": "HTTPSConnectionPool(host='www.hebpta.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hebpta.com.cn', port=443) at 0x702b475a1790>, 'Connection to www.hebpta.com.cn timed out. (connect timeout=25)'))",
       "source": "河北省人事考试网"
     },
     {
@@ -29,8 +29,8 @@
       "source": "中国公共招聘网"
     },
     {
-      "error": "HTTPSConnectionPool(host='m.bd.bendibao.com', port=443): Read timed out. (read timeout=25)",
-      "source": "保定本地宝－事业单位招聘"
+      "error": "403 Client Error: Forbidden for url: https://www.gaoxiaojob.com/company/detail/30087.html",
+      "source": "高校人才网－保定市教育局专区"
     },
     {
       "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
@@ -25788,6 +25788,56 @@
       "title": "2025年保定市阜平职教中心公开招聘教师21人公告",
       "url": "http://m.baoding.huatu.com/2025/0815/1555604.html"
     },
+    "http://m.baoding.huatu.com/2025/0815/1555604.html|f3b5f6897468c2f14797711d057a5792bfcd59ef5d64345595329e0ae639635c": {
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T20:29:57",
+      "classification": "likely",
+      "content_hash": "f3b5f6897468c2f14797711d057a5792bfcd59ef5d64345595329e0ae639635c",
+      "date": "2025-08-15",
+      "employment_terms": [
+        "人事代理",
+        "劳务派遣"
+      ],
+      "listing_context": "2025年保定市阜平职教中心公开招聘教师21人公告 教师 2025年保定市阜平职教中心公开招聘教师21人公告",
+      "matched_terms": [
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "报名",
+        "招聘工作人员",
+        "招聘教师",
+        "拟聘用",
+        "笔试",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "阜平县"
+      ],
+      "school_levels": [
+        "高中"
+      ],
+      "school_names": [
+        "阜平职教中心",
+        "有在职业教育学校",
+        "由阜平职教中心",
+        "00前将体检报告交至阜平职教中心",
+        "岗前培训工作由阜平职教中心"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "心理"
+      ],
+      "title": "2025年保定市阜平职教中心公开招聘教师21人公告",
+      "url": "http://m.baoding.huatu.com/2025/0815/1555604.html"
+    },
     "http://m.baoding.huatu.com/2025/0815/1555604.html|f3c9de652015190493ca2ad2e571b5e5e38e93306d663d417475d6062d6e7193": {
       "archived_at": "2026-10-24T04:56:32",
       "checked_at": "2026-10-23T21:36:49",
@@ -38451,6 +38501,57 @@
       "checked_at": "2026-08-20T19:12:46",
       "classification": "likely",
       "content_hash": "68746a6b46893d0094ffd41a3c49049033e454020af7f29405396ca38774a2c2",
+      "date": "2025-08-21",
+      "employment_terms": [],
+      "listing_context": "2025年保定市蠡县公开招聘教师80人公告 教师 2025年保定市蠡县公开招聘教师80人公告",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "报名",
+        "招聘工作人员",
+        "招聘教师",
+        "拟聘用",
+        "笔试",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "蠡县"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [
+        "普通高等学校"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "体育",
+        "历史",
+        "心理",
+        "政治",
+        "语文",
+        "音乐"
+      ],
+      "title": "2025年保定市蠡县公开招聘教师80人公告",
+      "url": "http://m.baoding.huatu.com/2025/0821/1555723.html"
+    },
+    "http://m.baoding.huatu.com/2025/0821/1555723.html|68b407bdd807811df7c05475c7bd4d83d95e20ba4588a0765d9c8db5c53ccb29": {
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T20:29:56",
+      "classification": "likely",
+      "content_hash": "68b407bdd807811df7c05475c7bd4d83d95e20ba4588a0765d9c8db5c53ccb29",
       "date": "2025-08-21",
       "employment_terms": [],
       "listing_context": "2025年保定市蠡县公开招聘教师80人公告 教师 2025年保定市蠡县公开招聘教师80人公告",
@@ -82410,6 +82511,57 @@
       "title": "2026年保定市高碑店一中选聘教师20名公告",
       "url": "http://m.baoding.huatu.com/2026/0114/1658040.html"
     },
+    "http://m.baoding.huatu.com/2026/0114/1658040.html|fde1d2963b7e14cc147717c1245fae69178c76b396e3d6286e13c480c3a6c768": {
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T20:29:55",
+      "classification": "likely",
+      "content_hash": "fde1d2963b7e14cc147717c1245fae69178c76b396e3d6286e13c480c3a6c768",
+      "date": "2026-01-14",
+      "employment_terms": [],
+      "listing_context": "2026年保定市高碑店一中选聘教师20名公告 教师 2026年保定市高碑店一中选聘教师20名公告",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘工作人员",
+        "招聘教师",
+        "拟聘用",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "高碑店市"
+      ],
+      "school_levels": [
+        "中学未细分"
+      ],
+      "school_names": [
+        "高碑店一中",
+        "决定面向社会公开选聘高碑店一中",
+        "高碑店市第二中学",
+        "度高碑店一中"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "思想政治",
+        "政治",
+        "语文"
+      ],
+      "title": "2026年保定市高碑店一中选聘教师20名公告",
+      "url": "http://m.baoding.huatu.com/2026/0114/1658040.html"
+    },
     "http://m.baoding.huatu.com/2026/0114/1658040.html|fe36366d3c603c1b14088938754e81323b39f54f8ee23f184c4a2025581b1f5a": {
       "archived_at": "2026-09-06T11:16:27",
       "checked_at": "2026-09-06T04:59:31",
@@ -83282,8 +83434,8 @@
       "url": "http://m.baoding.huatu.com/2026/0223/1700663.html"
     },
     "http://m.baoding.huatu.com/2026/0223/1700663.html|0a0748708f93b941a725f213c941603c7fa1e51926b4617e2f7a925ba7f1a40f": {
-      "archived_at": "2026-07-18T13:59:19",
-      "checked_at": "2026-07-18T08:22:02",
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T20:29:54",
       "classification": "confirmed",
       "content_hash": "0a0748708f93b941a725f213c941603c7fa1e51926b4617e2f7a925ba7f1a40f",
       "date": "2026-02-23",
@@ -115105,6 +115257,48 @@
       "title": "2026年度北京市丰台区职业教育中心学校雄安分校选聘教师36人公告",
       "url": "http://m.baoding.huatu.com/2026/0223/1700665.html"
     },
+    "http://m.baoding.huatu.com/2026/0223/1700665.html|5c8f8442b8f640357e8d99314fedb933b8a98b6dd454ef31b3104cd4d883bf5e": {
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T20:29:53",
+      "classification": "likely",
+      "content_hash": "5c8f8442b8f640357e8d99314fedb933b8a98b6dd454ef31b3104cd4d883bf5e",
+      "date": "2026-02-23",
+      "employment_terms": [],
+      "listing_context": "2026年度北京市丰台区职业教育中心学校雄安分校选聘教师36人公告 教师 2026年度北京市丰台区职业教育中心学校雄安分校选聘教师36人公告",
+      "matched_terms": [
+        "体检",
+        "公开招聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘教师",
+        "笔试",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [
+        "度北京市丰台区职业教育中心学校",
+        "全体教职员工接受北京市丰台区职业教育中心学校"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "政治",
+        "语文"
+      ],
+      "title": "2026年度北京市丰台区职业教育中心学校雄安分校选聘教师36人公告",
+      "url": "http://m.baoding.huatu.com/2026/0223/1700665.html"
+    },
     "http://m.baoding.huatu.com/2026/0223/1700665.html|5cf1ed6acd1d15b628c2ccaeec409d3034ac84ee077828e94b86db14b32a6cc5": {
       "archived_at": "2026-08-21T19:09:08",
       "checked_at": "2026-08-21T13:28:43",
@@ -139773,6 +139967,56 @@
       "title": "2026年保定市顺平县人力资源和社会保障局公开选聘高中教师20名公告",
       "url": "http://m.baoding.huatu.com/2026/0304/1700786.html"
     },
+    "http://m.baoding.huatu.com/2026/0304/1700786.html|73f797a6aca87256a228d147f72e31b13007f07aca8d09d826a89189b262c35f": {
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T20:29:52",
+      "classification": "likely",
+      "content_hash": "73f797a6aca87256a228d147f72e31b13007f07aca8d09d826a89189b262c35f",
+      "date": "2026-03-04",
+      "employment_terms": [],
+      "listing_context": "2026年保定市顺平县人力资源和社会保障局公开选聘高中教师20名公告 事业单位 2026年保定市顺平县人力资源和社会保障局公开选聘高中教师20名公告",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘工作人员",
+        "拟聘用",
+        "考察",
+        "资格复审",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "顺平县"
+      ],
+      "school_levels": [
+        "高中"
+      ],
+      "school_names": [
+        "取得报考岗位要求的高级中学",
+        "顺平县中学",
+        "如期取得毕业证等内容的学校",
+        "原顺平县实验中学"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "心理",
+        "思想政治",
+        "政治",
+        "语文"
+      ],
+      "title": "2026年保定市顺平县人力资源和社会保障局公开选聘高中教师20名公告",
+      "url": "http://m.baoding.huatu.com/2026/0304/1700786.html"
+    },
     "http://m.baoding.huatu.com/2026/0304/1700786.html|73f8c5275f97cf788e0284a1d398f40b71a142d97436488dc1fd1e4bdbefb44d": {
       "archived_at": "2026-08-16T13:17:04",
       "checked_at": "2026-08-16T07:10:52",
@@ -156486,6 +156730,58 @@
       "checked_at": "2026-07-01T10:32:23",
       "classification": "confirmed",
       "content_hash": "236ef208f775e74978bba229f8bed042b1128f735ab8d3beede74a8166952fbb",
+      "date": "2026-03-05",
+      "employment_terms": [
+        "民办"
+      ],
+      "listing_context": "2026年北京四中雄安校区公开选聘第二批教职人员22名公告 2026年北京四中雄安校区公开选聘第二批教职人员22名公告",
+      "matched_terms": [
+        "事业单位编制",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "报名",
+        "招聘教师",
+        "拟聘用",
+        "笔试",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "初中",
+        "高中"
+      ],
+      "school_names": [
+        "北京四中",
+        "结合北京四中",
+        "国家级三等奖及以上荣誉可放宽至中学",
+        "如公办示范校或优质民办学校",
+        "有地市级及以上公办示范校或优质民办学校"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "心理",
+        "思想政治",
+        "政治",
+        "英语"
+      ],
+      "title": "2026年北京四中雄安校区公开选聘第二批教职人员22名公告",
+      "url": "http://m.baoding.huatu.com/2026/0305/1700789.html"
+    },
+    "http://m.baoding.huatu.com/2026/0305/1700789.html|23ce7ff6d7ac86936abd1545404131fa68df43479711f77bfa9e3327fa9c3508": {
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T20:29:51",
+      "classification": "confirmed",
+      "content_hash": "23ce7ff6d7ac86936abd1545404131fa68df43479711f77bfa9e3327fa9c3508",
       "date": "2026-03-05",
       "employment_terms": [
         "民办"
@@ -200713,6 +201009,56 @@
       "title": "2026年北京四中雄安校区第二实验学校公开选聘第二批教职人员11名公告",
       "url": "http://m.baoding.huatu.com/2026/0305/1700791.html"
     },
+    "http://m.baoding.huatu.com/2026/0305/1700791.html|b55ecc2a8e468024f7f74964f3b3c5f83e06f3bdecbb028eb5c736823c766d44": {
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T20:29:50",
+      "classification": "confirmed",
+      "content_hash": "b55ecc2a8e468024f7f74964f3b3c5f83e06f3bdecbb028eb5c736823c766d44",
+      "date": "2026-03-05",
+      "employment_terms": [
+        "民办"
+      ],
+      "listing_context": "2026年北京四中雄安校区第二实验学校公开选聘第二批教职人员11名公告 2026年北京四中雄安校区第二实验学校公开选聘第二批教职人员11名公告",
+      "matched_terms": [
+        "事业单位编制",
+        "体检",
+        "公开选聘",
+        "公示",
+        "报名",
+        "招聘教师",
+        "拟聘用",
+        "笔试",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "中学未细分"
+      ],
+      "school_names": [
+        "北京四中雄安校区第二实验学校",
+        "结合北京四中雄安校区第二实验学校",
+        "国家级三等奖及以上荣誉可放宽至中学",
+        "如公办示范校或优质民办学校",
+        "有地市级及以上公办示范校或优质民办学校"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "心理",
+        "思想政治",
+        "政治",
+        "英语"
+      ],
+      "title": "2026年北京四中雄安校区第二实验学校公开选聘第二批教职人员11名公告",
+      "url": "http://m.baoding.huatu.com/2026/0305/1700791.html"
+    },
     "http://m.baoding.huatu.com/2026/0305/1700791.html|b5bdc76892a590fb3669bbddc5467db4e48dbc2f5c8fdbb58038a30606978adc": {
       "archived_at": "2026-09-26T21:25:14",
       "checked_at": "2026-09-26T16:37:18",
@@ -214378,6 +214724,53 @@
         "笔试",
         "选聘教师",
         "面试"
+      ],
+      "regions": [
+        "顺平县"
+      ],
+      "school_levels": [
+        "高中"
+      ],
+      "school_names": [
+        "博文高级中学",
+        "博文高级中学是保定朗宸教育科技有限公司投资建设的一所民办全日制寄宿学校",
+        "是在当地政府正确领导和亲切关怀下建设的窗口学校",
+        "毕业学校",
+        "自选所应聘学科高中学"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "信息技术",
+        "化学",
+        "历史",
+        "地理",
+        "政治",
+        "数学",
+        "物理",
+        "生物",
+        "英语",
+        "语文"
+      ],
+      "title": "2026年保定市顺平县博文高级中学招聘教师33名公告",
+      "url": "http://m.baoding.huatu.com/2026/0305/1700794.html"
+    },
+    "http://m.baoding.huatu.com/2026/0305/1700794.html|419414cca19a7ccdba4004687ab44ce24833998b8e92b739ef539b42c3beeb62": {
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T20:29:49",
+      "classification": "needs_review",
+      "content_hash": "419414cca19a7ccdba4004687ab44ce24833998b8e92b739ef539b42c3beeb62",
+      "date": "2026-03-05",
+      "employment_terms": [],
+      "listing_context": "2026年保定市顺平县博文高级中学招聘教师33名公告 2026年保定市顺平县博文高级中学招聘教师33名公告",
+      "matched_terms": [
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "报名",
+        "招聘教师",
+        "选聘教师"
       ],
       "regions": [
         "顺平县"
@@ -262706,6 +263099,61 @@
       "title": "2026年北京师范大学保定实验学校公开招聘教师50名公告",
       "url": "http://m.baoding.huatu.com/2026/0326/1701064.html"
     },
+    "http://m.baoding.huatu.com/2026/0326/1701064.html|eef29b8d9685997f1b312dc1d133111264467298413c96b2083ea15ba56d6a1b": {
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T20:29:48",
+      "classification": "likely",
+      "content_hash": "eef29b8d9685997f1b312dc1d133111264467298413c96b2083ea15ba56d6a1b",
+      "date": "2026-03-26",
+      "employment_terms": [],
+      "listing_context": "2026年北京师范大学保定实验学校公开招聘教师50名公告 2026年北京师范大学保定实验学校公开招聘教师50名公告",
+      "matched_terms": [
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "报名",
+        "招聘工作人员",
+        "招聘教师",
+        "拟聘用",
+        "笔试",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "保定市"
+      ],
+      "school_levels": [
+        "初中"
+      ],
+      "school_names": [
+        "北京师范大学保定实验学校",
+        "北京师范大学保定实验学校是一所九年一贯制公办学校",
+        "具体以报考学校",
+        "以报考学校",
+        "考核形式以报考学校"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "化学",
+        "历史",
+        "地理",
+        "心理",
+        "数学",
+        "物理",
+        "生物",
+        "英语",
+        "语文",
+        "道德与法治"
+      ],
+      "title": "2026年北京师范大学保定实验学校公开招聘教师50名公告",
+      "url": "http://m.baoding.huatu.com/2026/0326/1701064.html"
+    },
     "http://m.baoding.huatu.com/2026/0326/1701064.html|ef48d1787f38dfa3caa004173a0eea855924f91bbbd237df1cfdf5868d2694fb": {
       "archived_at": "2026-11-15T07:00:17",
       "checked_at": "2026-11-14T22:41:43",
@@ -267253,6 +267701,57 @@
       "checked_at": "2026-09-20T16:24:41",
       "classification": "likely",
       "content_hash": "1f2cfcce26173ded754c7eac4aea7fb3ceb902d233bab9cef3ddda5662f3796b",
+      "date": "2026-04-29",
+      "employment_terms": [],
+      "listing_context": "2026年保定市唐县教育和体育局公开选聘高中教师15名公告 事业单位 2026年保定市唐县教育和体育局公开选聘高中教师15名公告",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘工作人员",
+        "拟聘用",
+        "教育事业单位",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "唐县"
+      ],
+      "school_levels": [
+        "高中"
+      ],
+      "school_names": [
+        "取得报考岗位要求的高级中学",
+        "如期取得毕业证等内容的学校",
+        "唐县第一中学"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "心理",
+        "思想政治",
+        "政治",
+        "语文"
+      ],
+      "title": "2026年保定市唐县教育和体育局公开选聘高中教师15名公告",
+      "url": "http://m.baoding.huatu.com/2026/0429/1707815.html"
+    },
+    "http://m.baoding.huatu.com/2026/0429/1707815.html|1fcca29eb7a6f3f7ce6ed66c0ccecdb394afb160719854760f83d266f21926a5": {
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T20:29:47",
+      "classification": "likely",
+      "content_hash": "1fcca29eb7a6f3f7ce6ed66c0ccecdb394afb160719854760f83d266f21926a5",
       "date": "2026-04-29",
       "employment_terms": [],
       "listing_context": "2026年保定市唐县教育和体育局公开选聘高中教师15名公告 事业单位 2026年保定市唐县教育和体育局公开选聘高中教师15名公告",
@@ -288388,6 +288887,60 @@
       "checked_at": "2026-10-25T21:07:08",
       "classification": "likely",
       "content_hash": "0bc1e8ad25ca31ccc9dedcd1a777437d191a3c53d0605795acb4a3e83ab81dba",
+      "date": "2026-06-09",
+      "employment_terms": [],
+      "listing_context": "2026年北京师范大学保定实验学校选聘教师30名（事业编）公告 2026年北京师范大学保定实验学校选聘教师30名（事业编）公告",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘工作人员",
+        "拟聘用",
+        "教育事业单位",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "保定市"
+      ],
+      "school_levels": [
+        "中学未细分"
+      ],
+      "school_names": [
+        "北京师范大学保定实验学校",
+        "为满足北京师范大学保定实验学校",
+        "现为北京师范大学保定实验学校",
+        "旭阳路158号北京师范大学保定实验学校",
+        "北师大保定实验学校"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "心理",
+        "思想政治",
+        "政治",
+        "科学",
+        "语文"
+      ],
+      "title": "2026年北京师范大学保定实验学校选聘教师30名（事业编）公告",
+      "url": "http://m.baoding.huatu.com/2026/0609/1711969.html"
+    },
+    "http://m.baoding.huatu.com/2026/0609/1711969.html|0bd118e17d2403609156a368db2580235a7ee47b7bb423187ac6a3606af67e0b": {
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T20:29:46",
+      "classification": "likely",
+      "content_hash": "0bd118e17d2403609156a368db2580235a7ee47b7bb423187ac6a3606af67e0b",
       "date": "2026-06-09",
       "employment_terms": [],
       "listing_context": "2026年北京师范大学保定实验学校选聘教师30名（事业编）公告 2026年北京师范大学保定实验学校选聘教师30名（事业编）公告",
@@ -321182,8 +321735,8 @@
       "url": "http://m.baoding.huatu.com/2026/0709/1712444.html"
     },
     "http://m.baoding.huatu.com/2026/0709/1712444.html|680b16917a65b7b6a1ddc65648586bf6af56b36fbb99a38e975ec890e554277b": {
-      "archived_at": "2026-10-21T05:10:41",
-      "checked_at": "2026-10-20T21:49:21",
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T20:29:45",
       "classification": "confirmed",
       "content_hash": "680b16917a65b7b6a1ddc65648586bf6af56b36fbb99a38e975ec890e554277b",
       "date": "2026-07-09",
@@ -338940,6 +339493,57 @@
       "checked_at": "2026-11-27T21:33:03",
       "classification": "likely",
       "content_hash": "449337f88a33987ae2162a918166fb8ab7802a09441752a0168e251f185356e7",
+      "date": "2026-08-11",
+      "employment_terms": [],
+      "listing_context": "2026年保定安国市、定兴县公开选聘高中教师28名公告 2026年保定安国市、定兴县公开选聘高中教师28名公告",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘工作人员",
+        "拟聘用",
+        "教育事业单位",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "定兴县",
+        "安国市"
+      ],
+      "school_levels": [
+        "高中"
+      ],
+      "school_names": [
+        "具有报考岗位要求的高级中学",
+        "河北安国中学"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "心理",
+        "思想政治",
+        "政治",
+        "语文"
+      ],
+      "title": "2026年保定安国市、定兴县公开选聘高中教师28名公告",
+      "url": "http://m.baoding.huatu.com/2026/0811/1712938.html"
+    },
+    "http://m.baoding.huatu.com/2026/0811/1712938.html|453a6b831c532accb8a0750ee2751fd694288dccc4b96908e6accc5f51675bf0": {
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T20:29:44",
+      "classification": "likely",
+      "content_hash": "453a6b831c532accb8a0750ee2751fd694288dccc4b96908e6accc5f51675bf0",
       "date": "2026-08-11",
       "employment_terms": [],
       "listing_context": "2026年保定安国市、定兴县公开选聘高中教师28名公告 2026年保定安国市、定兴县公开选聘高中教师28名公告",
@@ -488258,8 +488862,8 @@
       "url": "https://m.bd.bendibao.com/job/36433.shtm"
     },
     "https://m.bd.bendibao.com/job/36433.shtm|941ca04989d0ee0e4cd7289899e450cbcd96ea6cfab3fb8880eed9070b0addd4": {
-      "archived_at": "2026-11-26T21:51:04",
-      "checked_at": "2026-11-26T08:46:25",
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T08:18:04",
       "classification": "likely",
       "content_hash": "941ca04989d0ee0e4cd7289899e450cbcd96ea6cfab3fb8880eed9070b0addd4",
       "date": "2026-06-10",
@@ -488278,6 +488882,7 @@
       ],
       "school_names": [],
       "source": "保定本地宝－事业单位招聘",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [],
@@ -488528,8 +489133,8 @@
       "url": "https://m.bd.bendibao.com/job/36471.shtm"
     },
     "https://m.bd.bendibao.com/job/36471.shtm|941ca04989d0ee0e4cd7289899e450cbcd96ea6cfab3fb8880eed9070b0addd4": {
-      "archived_at": "2026-11-26T21:51:04",
-      "checked_at": "2026-11-26T08:46:24",
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T08:18:03",
       "classification": "needs_review",
       "content_hash": "941ca04989d0ee0e4cd7289899e450cbcd96ea6cfab3fb8880eed9070b0addd4",
       "date": "2026-06-16",
@@ -488548,6 +489153,7 @@
       ],
       "school_names": [],
       "source": "保定本地宝－事业单位招聘",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [],
@@ -488845,8 +489451,8 @@
       "url": "https://m.bd.bendibao.com/job/36472.shtm"
     },
     "https://m.bd.bendibao.com/job/36472.shtm|1c10f6202a8623adb62182038410cc8662b8bce88f3a427f4f9352278efe3928": {
-      "archived_at": "2026-11-26T21:51:04",
-      "checked_at": "2026-11-26T08:46:23",
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T08:18:01",
       "classification": "likely",
       "content_hash": "1c10f6202a8623adb62182038410cc8662b8bce88f3a427f4f9352278efe3928",
       "date": "2026-06-16",
@@ -488879,6 +489485,7 @@
         "培智学校"
       ],
       "source": "保定本地宝－事业单位招聘",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [
@@ -491148,8 +491755,8 @@
       "url": "https://m.bd.bendibao.com/job/36488.shtm"
     },
     "https://m.bd.bendibao.com/job/36488.shtm|8e818d4b245fafb42522b5bba1ec9a31b5a1c44676a5db0df63e4ca7e94f0e63": {
-      "archived_at": "2026-11-27T21:33:19",
-      "checked_at": "2026-11-27T08:57:23",
+      "archived_at": "2026-11-29T07:52:08",
+      "checked_at": "2026-11-28T08:18:00",
       "classification": "likely",
       "content_hash": "8e818d4b245fafb42522b5bba1ec9a31b5a1c44676a5db0df63e4ca7e94f0e63",
       "date": "2026-06-18",
@@ -491188,6 +491795,7 @@
         "河北祖冲之中学"
       ],
       "source": "保定本地宝－事业单位招聘",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [
@@ -544321,9 +544929,9 @@
   "initialized": true,
   "items": {
     "http://m.baoding.huatu.com/2025/0815/1555604.html": {
-      "checked_at": "2026-11-28T20:29:57",
+      "checked_at": "2026-11-29T07:52:06",
       "classification": "likely",
-      "content_hash": "f3b5f6897468c2f14797711d057a5792bfcd59ef5d64345595329e0ae639635c",
+      "content_hash": "aa58e37d8057fa1f99fa50d3c3844b16d31463949b35895edd08e65d3f82cae4",
       "date": "2025-08-15",
       "employment_terms": [
         "人事代理",
@@ -544342,7 +544950,6 @@
         "招聘教师",
         "拟聘用",
         "笔试",
-        "资格复审",
         "选聘教师",
         "递补",
         "面试"
@@ -544370,9 +544977,9 @@
       "url": "http://m.baoding.huatu.com/2025/0815/1555604.html"
     },
     "http://m.baoding.huatu.com/2025/0821/1555723.html": {
-      "checked_at": "2026-11-28T20:29:56",
+      "checked_at": "2026-11-29T07:52:05",
       "classification": "likely",
-      "content_hash": "68b407bdd807811df7c05475c7bd4d83d95e20ba4588a0765d9c8db5c53ccb29",
+      "content_hash": "be6c643ffc5e752b06c3edcfcb1458da574db0a1bd77e68c5c3d9ebd36906092",
       "date": "2025-08-21",
       "employment_terms": [],
       "listing_context": "2025年保定市蠡县公开招聘教师80人公告 教师 2025年保定市蠡县公开招聘教师80人公告",
@@ -544420,9 +545027,9 @@
       "url": "http://m.baoding.huatu.com/2025/0821/1555723.html"
     },
     "http://m.baoding.huatu.com/2026/0114/1658040.html": {
-      "checked_at": "2026-11-28T20:29:55",
+      "checked_at": "2026-11-29T07:52:04",
       "classification": "likely",
-      "content_hash": "fde1d2963b7e14cc147717c1245fae69178c76b396e3d6286e13c480c3a6c768",
+      "content_hash": "7c13740ff587ad6e2375c94b0461a13a36d1a7756bbe9911425e151211991c23",
       "date": "2026-01-14",
       "employment_terms": [],
       "listing_context": "2026年保定市高碑店一中选聘教师20名公告 教师 2026年保定市高碑店一中选聘教师20名公告",
@@ -544441,7 +545048,6 @@
         "招聘教师",
         "拟聘用",
         "考察",
-        "资格复审",
         "选聘教师",
         "递补",
         "面试"
@@ -544470,9 +545076,9 @@
       "url": "http://m.baoding.huatu.com/2026/0114/1658040.html"
     },
     "http://m.baoding.huatu.com/2026/0223/1700663.html": {
-      "checked_at": "2026-11-28T20:29:54",
+      "checked_at": "2026-11-29T07:52:02",
       "classification": "confirmed",
-      "content_hash": "0a0748708f93b941a725f213c941603c7fa1e51926b4617e2f7a925ba7f1a40f",
+      "content_hash": "1c29dffa02e57230ab2e9767647693293cbc330f25467d06be9aed68365a1eac",
       "date": "2026-02-23",
       "employment_terms": [],
       "listing_context": "2026年度河北雄安新区新建片区学校选聘教师30名公告 教师 2026年度河北雄安新区新建片区学校选聘教师30名公告",
@@ -544514,9 +545120,9 @@
       "url": "http://m.baoding.huatu.com/2026/0223/1700663.html"
     },
     "http://m.baoding.huatu.com/2026/0223/1700665.html": {
-      "checked_at": "2026-11-28T20:29:53",
+      "checked_at": "2026-11-29T07:52:01",
       "classification": "likely",
-      "content_hash": "5c8f8442b8f640357e8d99314fedb933b8a98b6dd454ef31b3104cd4d883bf5e",
+      "content_hash": "4647bec73d1534c6658d29ea80e0422229dc338aea68a5239e4948d0550a6781",
       "date": "2026-02-23",
       "employment_terms": [],
       "listing_context": "2026年度北京市丰台区职业教育中心学校雄安分校选聘教师36人公告 教师 2026年度北京市丰台区职业教育中心学校雄安分校选聘教师36人公告",
@@ -544555,9 +545161,9 @@
       "url": "http://m.baoding.huatu.com/2026/0223/1700665.html"
     },
     "http://m.baoding.huatu.com/2026/0304/1700786.html": {
-      "checked_at": "2026-11-28T20:29:52",
+      "checked_at": "2026-11-29T07:52:00",
       "classification": "likely",
-      "content_hash": "73f797a6aca87256a228d147f72e31b13007f07aca8d09d826a89189b262c35f",
+      "content_hash": "2ffa3d4ee2eadf282a9c1892caba6b7fff7d0a79f58940a5d887e78d9ab32328",
       "date": "2026-03-04",
       "employment_terms": [],
       "listing_context": "2026年保定市顺平县人力资源和社会保障局公开选聘高中教师20名公告 事业单位 2026年保定市顺平县人力资源和社会保障局公开选聘高中教师20名公告",
@@ -544604,9 +545210,9 @@
       "url": "http://m.baoding.huatu.com/2026/0304/1700786.html"
     },
     "http://m.baoding.huatu.com/2026/0305/1700789.html": {
-      "checked_at": "2026-11-28T20:29:51",
+      "checked_at": "2026-11-29T07:51:59",
       "classification": "confirmed",
-      "content_hash": "23ce7ff6d7ac86936abd1545404131fa68df43479711f77bfa9e3327fa9c3508",
+      "content_hash": "5507921812f8f3f09b146dc36ee3cc854c8ca749e86feab280cc0436d5dd2249",
       "date": "2026-03-05",
       "employment_terms": [
         "民办"
@@ -544655,9 +545261,9 @@
       "url": "http://m.baoding.huatu.com/2026/0305/1700789.html"
     },
     "http://m.baoding.huatu.com/2026/0305/1700791.html": {
-      "checked_at": "2026-11-28T20:29:50",
+      "checked_at": "2026-11-29T07:51:58",
       "classification": "confirmed",
-      "content_hash": "b55ecc2a8e468024f7f74964f3b3c5f83e06f3bdecbb028eb5c736823c766d44",
+      "content_hash": "cfc3c7694ee5811eff93db2b1984ace55804796ed96a8591c1bb839fb639cee4",
       "date": "2026-03-05",
       "employment_terms": [
         "民办"
@@ -544704,9 +545310,9 @@
       "url": "http://m.baoding.huatu.com/2026/0305/1700791.html"
     },
     "http://m.baoding.huatu.com/2026/0305/1700794.html": {
-      "checked_at": "2026-11-28T20:29:49",
+      "checked_at": "2026-11-29T07:51:57",
       "classification": "needs_review",
-      "content_hash": "419414cca19a7ccdba4004687ab44ce24833998b8e92b739ef539b42c3beeb62",
+      "content_hash": "96e8959152e957eb74c825c674830c9860db8bb0112eeda5b4050736936bce31",
       "date": "2026-03-05",
       "employment_terms": [],
       "listing_context": "2026年保定市顺平县博文高级中学招聘教师33名公告 2026年保定市顺平县博文高级中学招聘教师33名公告",
@@ -544716,6 +545322,7 @@
         "公开选聘",
         "报名",
         "招聘教师",
+        "资格复审",
         "选聘教师"
       ],
       "regions": [
@@ -544750,9 +545357,9 @@
       "url": "http://m.baoding.huatu.com/2026/0305/1700794.html"
     },
     "http://m.baoding.huatu.com/2026/0326/1701064.html": {
-      "checked_at": "2026-11-28T20:29:48",
+      "checked_at": "2026-11-29T07:51:56",
       "classification": "likely",
-      "content_hash": "eef29b8d9685997f1b312dc1d133111264467298413c96b2083ea15ba56d6a1b",
+      "content_hash": "b73832176ea4e8c2ba08a35ce118a351c7faadc1f2e0107cbc9c46af7ca1eb5a",
       "date": "2026-03-26",
       "employment_terms": [],
       "listing_context": "2026年北京师范大学保定实验学校公开招聘教师50名公告 2026年北京师范大学保定实验学校公开招聘教师50名公告",
@@ -544804,9 +545411,9 @@
       "url": "http://m.baoding.huatu.com/2026/0326/1701064.html"
     },
     "http://m.baoding.huatu.com/2026/0429/1707815.html": {
-      "checked_at": "2026-11-28T20:29:47",
+      "checked_at": "2026-11-29T07:51:55",
       "classification": "likely",
-      "content_hash": "1fcca29eb7a6f3f7ce6ed66c0ccecdb394afb160719854760f83d266f21926a5",
+      "content_hash": "a0bfcbbb316032dc81942a2acc87529136e22a43c41190cf7151c5954332485d",
       "date": "2026-04-29",
       "employment_terms": [],
       "listing_context": "2026年保定市唐县教育和体育局公开选聘高中教师15名公告 事业单位 2026年保定市唐县教育和体育局公开选聘高中教师15名公告",
@@ -544854,9 +545461,9 @@
       "url": "http://m.baoding.huatu.com/2026/0429/1707815.html"
     },
     "http://m.baoding.huatu.com/2026/0609/1711969.html": {
-      "checked_at": "2026-11-28T20:29:46",
+      "checked_at": "2026-11-29T07:51:54",
       "classification": "likely",
-      "content_hash": "0bd118e17d2403609156a368db2580235a7ee47b7bb423187ac6a3606af67e0b",
+      "content_hash": "ca4d1826c4c47927685264a0a06a21ac62bee9789456ccb02d3bb3ecfb60b428",
       "date": "2026-06-09",
       "employment_terms": [],
       "listing_context": "2026年北京师范大学保定实验学校选聘教师30名（事业编）公告 2026年北京师范大学保定实验学校选聘教师30名（事业编）公告",
@@ -544907,9 +545514,9 @@
       "url": "http://m.baoding.huatu.com/2026/0609/1711969.html"
     },
     "http://m.baoding.huatu.com/2026/0709/1712444.html": {
-      "checked_at": "2026-11-28T20:29:45",
+      "checked_at": "2026-11-29T07:51:53",
       "classification": "confirmed",
-      "content_hash": "680b16917a65b7b6a1ddc65648586bf6af56b36fbb99a38e975ec890e554277b",
+      "content_hash": "ef55c11bb83ca2dc75b0dfae2e11603ccaca9d761fc781bb5a386718ac3b68ae",
       "date": "2026-07-09",
       "employment_terms": [],
       "listing_context": "2026年河北阜平中学公开选聘高中教师10名公告 2026年河北阜平中学公开选聘高中教师10名公告",
@@ -544958,9 +545565,9 @@
       "url": "http://m.baoding.huatu.com/2026/0709/1712444.html"
     },
     "http://m.baoding.huatu.com/2026/0811/1712938.html": {
-      "checked_at": "2026-11-28T20:29:44",
+      "checked_at": "2026-11-29T07:51:52",
       "classification": "likely",
-      "content_hash": "453a6b831c532accb8a0750ee2751fd694288dccc4b96908e6accc5f51675bf0",
+      "content_hash": "ab516f2dc42374dff77ccfdca3e0bef05cd759d2c8264cf8ddec29a74ba666ff",
       "date": "2026-08-11",
       "employment_terms": [],
       "listing_context": "2026年保定安国市、定兴县公开选聘高中教师28名公告 2026年保定安国市、定兴县公开选聘高中教师28名公告",
@@ -545131,10 +545738,11 @@
       "url": "https://jyj.baoding.gov.cn/content-159-4922.html"
     },
     "https://m.bd.bendibao.com/job/36433.shtm": {
-      "checked_at": "2026-11-28T08:18:04",
+      "checked_at": "2026-11-29T07:51:46",
       "classification": "likely",
-      "content_hash": "941ca04989d0ee0e4cd7289899e450cbcd96ea6cfab3fb8880eed9070b0addd4",
+      "content_hash": "c544f4aae97943ea8e42271480cf26180a6f385b73967bb014d23c93a4c3b7f1",
       "date": "2026-06-10",
+      "detail_error": "404 Client Error: Not Found for url: https://m.bd.bendibao.com/challenge?return=%2Fjob%2F36433.shtm&reason=rate",
       "employment_terms": [],
       "listing_context": "2026保定14家市直教育事业单位选聘教师公告 2026-06-10 17:33 2026保定14家市直教育事业单位选聘教师公告 2026-06-10 17:33",
       "matched_terms": [
@@ -545150,7 +545758,6 @@
       ],
       "school_names": [],
       "source": "保定本地宝－事业单位招聘",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [],
@@ -545158,10 +545765,11 @@
       "url": "https://m.bd.bendibao.com/job/36433.shtm"
     },
     "https://m.bd.bendibao.com/job/36471.shtm": {
-      "checked_at": "2026-11-28T08:18:03",
+      "checked_at": "2026-11-29T07:51:46",
       "classification": "needs_review",
-      "content_hash": "941ca04989d0ee0e4cd7289899e450cbcd96ea6cfab3fb8880eed9070b0addd4",
+      "content_hash": "fe09925ae9095ad076ac2231735d01873debc25a095625e707ec1b7239e746c7",
       "date": "2026-06-16",
+      "detail_error": "404 Client Error: Not Found for url: https://m.bd.bendibao.com/challenge?return=%2Fjob%2F36471.shtm&reason=rate",
       "employment_terms": [],
       "listing_context": "2026保定事业单位统一招聘教师类岗位工作人员面试公告 2026-06-16 16:42 2026保定事业单位统一招聘教师类岗位工作人员面试公告 2026-06-16 16:42",
       "matched_terms": [
@@ -545177,7 +545785,6 @@
       ],
       "school_names": [],
       "source": "保定本地宝－事业单位招聘",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [],
@@ -545185,22 +545792,20 @@
       "url": "https://m.bd.bendibao.com/job/36471.shtm"
     },
     "https://m.bd.bendibao.com/job/36472.shtm": {
-      "checked_at": "2026-11-28T08:18:01",
+      "checked_at": "2026-11-29T07:51:44",
       "classification": "likely",
-      "content_hash": "1c10f6202a8623adb62182038410cc8662b8bce88f3a427f4f9352278efe3928",
+      "content_hash": "2a7d288063d75f9368d5f12a6ddc5acd14340019d8e42e1c643a171b0f62783e",
       "date": "2026-06-16",
       "employment_terms": [],
       "listing_context": "2026保定事业单位统一招聘教师类面试参考教材目录 2026-06-16 16:49 2026保定事业单位统一招聘教师类面试参考教材目录 2026-06-16 16:49",
       "matched_terms": [
         "事业单位公开招聘",
         "事业单位招聘",
-        "体检",
         "公开招聘",
-        "报名",
         "招聘教师",
         "教育事业单位",
-        "考察",
-        "选聘教师",
+        "笔试",
+        "资格复审",
         "面试"
       ],
       "regions": [
@@ -545218,7 +545823,6 @@
         "培智学校"
       ],
       "source": "保定本地宝－事业单位招聘",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [
@@ -545246,9 +545850,9 @@
       "url": "https://m.bd.bendibao.com/job/36472.shtm"
     },
     "https://m.bd.bendibao.com/job/36488.shtm": {
-      "checked_at": "2026-11-28T08:18:00",
+      "checked_at": "2026-11-29T07:51:44",
       "classification": "likely",
-      "content_hash": "8e818d4b245fafb42522b5bba1ec9a31b5a1c44676a5db0df63e4ca7e94f0e63",
+      "content_hash": "e1a3fa2ffd4eb5fde2566c2e411fd2322962688cbe06644b424db7e49e4f4f1a",
       "date": "2026-06-18",
       "employment_terms": [],
       "listing_context": "2026涞水县公开选聘高中教师公告 2026-06-18 13:37 2026涞水县公开选聘高中教师公告 2026-06-18 13:37",
@@ -545285,7 +545889,6 @@
         "河北祖冲之中学"
       ],
       "source": "保定本地宝－事业单位招聘",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [
@@ -545299,7 +545902,7 @@
     },
     "https://rsj.baoding.gov.cn/sydwzp?noticeId=96#/examinee/mobileHostPage/home": {
       "api_hash": "2e78e581aa7c6e3faf1627c2d6b7c421082ec77f1ffff1deb3017343d7d99ef9",
-      "checked_at": "2026-11-28T20:27:20",
+      "checked_at": "2026-11-29T07:49:54",
       "classification": "needs_review",
       "content_hash": "2e78e581aa7c6e3faf1627c2d6b7c421082ec77f1ffff1deb3017343d7d99ef9",
       "date": "2026-09-24",
@@ -545886,6 +546489,7 @@
       ],
       "school_names": [],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [],
@@ -545927,6 +546531,7 @@
       ],
       "school_names": [],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [],
@@ -545969,6 +546574,7 @@
       ],
       "school_names": [],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [],
@@ -545997,6 +546603,7 @@
         "定兴县第三中学"
       ],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -546027,6 +546634,7 @@
         "定兴县第三中学"
       ],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -546057,6 +546665,7 @@
         "定兴县第三中学"
       ],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -546087,6 +546696,7 @@
         "定兴县第三中学"
       ],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -546117,6 +546727,7 @@
         "定兴县北河中学"
       ],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -546147,6 +546758,7 @@
         "定兴县北河中学"
       ],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -546177,6 +546789,7 @@
         "定兴县北河中学"
       ],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -546186,5 +546799,5 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298241.html"
     }
   },
-  "last_run": "2026-11-28T20:30:00"
+  "last_run": "2026-11-29T07:52:10"
 }
