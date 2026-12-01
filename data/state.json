@@ -21,16 +21,12 @@
       "source": "河北人社网"
     },
     {
-      "error": "HTTPSConnectionPool(host='www.hebpta.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hebpta.com.cn', port=443) at 0x7063197e0550>, 'Connection to www.hebpta.com.cn timed out. (connect timeout=25)'))",
+      "error": "HTTPSConnectionPool(host='www.hebpta.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hebpta.com.cn', port=443) at 0x7472645e5090>, 'Connection to www.hebpta.com.cn timed out. (connect timeout=25)'))",
       "source": "河北省人事考试网"
     },
     {
       "error": "HTTPSConnectionPool(host='job.mohrss.gov.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='job.mohrss.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "source": "中国公共招聘网"
-    },
-    {
-      "error": "403 Client Error: Forbidden for url: https://www.gaoxiaojob.com/company/detail/30087.html",
-      "source": "高校人才网－保定市教育局专区"
     },
     {
       "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
@@ -18384,6 +18380,55 @@
       "checked_at": "2026-07-29T19:54:39",
       "classification": "likely",
       "content_hash": "afba99c1947dcf939c807782668536d37d7b5e5c4a67e764d15992e993bd64bc",
+      "date": "2025-08-15",
+      "employment_terms": [
+        "人事代理",
+        "劳务派遣"
+      ],
+      "listing_context": "2025年保定市阜平职教中心公开招聘教师21人公告 教师 2025年保定市阜平职教中心公开招聘教师21人公告",
+      "matched_terms": [
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "报名",
+        "招聘工作人员",
+        "招聘教师",
+        "拟聘用",
+        "笔试",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "阜平县"
+      ],
+      "school_levels": [
+        "高中"
+      ],
+      "school_names": [
+        "阜平职教中心",
+        "有在职业教育学校",
+        "由阜平职教中心",
+        "00前将体检报告交至阜平职教中心",
+        "岗前培训工作由阜平职教中心"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "心理"
+      ],
+      "title": "2025年保定市阜平职教中心公开招聘教师21人公告",
+      "url": "http://m.baoding.huatu.com/2025/0815/1555604.html"
+    },
+    "http://m.baoding.huatu.com/2025/0815/1555604.html|afc0e193bbf13d0477ef993fb487fc3c06586f0c96155607974a2d85256d72e4": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:53",
+      "classification": "likely",
+      "content_hash": "afc0e193bbf13d0477ef993fb487fc3c06586f0c96155607974a2d85256d72e4",
       "date": "2025-08-15",
       "employment_terms": [
         "人事代理",
@@ -52365,6 +52410,57 @@
       "title": "2025年保定市蠡县公开招聘教师80人公告",
       "url": "http://m.baoding.huatu.com/2025/0821/1555723.html"
     },
+    "http://m.baoding.huatu.com/2025/0821/1555723.html|e8208eb0c6a3b76ee941f48ca48f9f86269b6fbafeab8c980fbbf65e1c4e17b6": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:52",
+      "classification": "likely",
+      "content_hash": "e8208eb0c6a3b76ee941f48ca48f9f86269b6fbafeab8c980fbbf65e1c4e17b6",
+      "date": "2025-08-21",
+      "employment_terms": [],
+      "listing_context": "2025年保定市蠡县公开招聘教师80人公告 教师 2025年保定市蠡县公开招聘教师80人公告",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "报名",
+        "招聘工作人员",
+        "招聘教师",
+        "拟聘用",
+        "笔试",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "蠡县"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [
+        "普通高等学校"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "体育",
+        "历史",
+        "心理",
+        "政治",
+        "语文",
+        "音乐"
+      ],
+      "title": "2025年保定市蠡县公开招聘教师80人公告",
+      "url": "http://m.baoding.huatu.com/2025/0821/1555723.html"
+    },
     "http://m.baoding.huatu.com/2025/0821/1555723.html|e838aa76f32f8f22ea16fde06853884b58b3309c024959039f7c147fa856958c": {
       "archived_at": "2026-08-09T02:37:38",
       "checked_at": "2026-08-08T19:10:35",
@@ -57022,6 +57118,56 @@
         "招聘教师",
         "拟聘用",
         "笔试",
+        "考察",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "高碑店市"
+      ],
+      "school_levels": [
+        "中学未细分"
+      ],
+      "school_names": [
+        "高碑店一中",
+        "决定面向社会公开选聘高碑店一中",
+        "高碑店市第二中学",
+        "度高碑店一中"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "思想政治",
+        "政治",
+        "语文"
+      ],
+      "title": "2026年保定市高碑店一中选聘教师20名公告",
+      "url": "http://m.baoding.huatu.com/2026/0114/1658040.html"
+    },
+    "http://m.baoding.huatu.com/2026/0114/1658040.html|0ee199d40329c21a7cd4e9efcb0074f6a319e6e8fea26e8bdfa0d28d496a4580": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:51",
+      "classification": "likely",
+      "content_hash": "0ee199d40329c21a7cd4e9efcb0074f6a319e6e8fea26e8bdfa0d28d496a4580",
+      "date": "2026-01-14",
+      "employment_terms": [],
+      "listing_context": "2026年保定市高碑店一中选聘教师20名公告 教师 2026年保定市高碑店一中选聘教师20名公告",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘工作人员",
+        "招聘教师",
+        "拟聘用",
         "考察",
         "选聘教师",
         "递补",
@@ -106145,6 +106291,51 @@
       "title": "2026年度河北雄安新区新建片区学校选聘教师30名公告",
       "url": "http://m.baoding.huatu.com/2026/0223/1700663.html"
     },
+    "http://m.baoding.huatu.com/2026/0223/1700663.html|eb8b8b2f4239df8922ab35d7331bf33b7e03dc3249545fe12ae95cb26697c5d3": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:50",
+      "classification": "confirmed",
+      "content_hash": "eb8b8b2f4239df8922ab35d7331bf33b7e03dc3249545fe12ae95cb26697c5d3",
+      "date": "2026-02-23",
+      "employment_terms": [],
+      "listing_context": "2026年度河北雄安新区新建片区学校选聘教师30名公告 教师 2026年度河北雄安新区新建片区学校选聘教师30名公告",
+      "matched_terms": [
+        "事业编制管理",
+        "体检",
+        "公开招聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘教师",
+        "拟聘用",
+        "笔试",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区",
+        "安新县"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [
+        "度河北雄安新区新建片区学校",
+        "度雄安新区新建片区学校"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "政治",
+        "语文"
+      ],
+      "title": "2026年度河北雄安新区新建片区学校选聘教师30名公告",
+      "url": "http://m.baoding.huatu.com/2026/0223/1700663.html"
+    },
     "http://m.baoding.huatu.com/2026/0223/1700663.html|ec3c4a66d027ddd75bea59893880ae4af16d2e92f0782854d78ed65bb5600080": {
       "archived_at": "2026-07-13T04:11:38",
       "checked_at": "2026-07-12T19:40:28",
@@ -125351,6 +125542,48 @@
       "title": "2026年度北京市丰台区职业教育中心学校雄安分校选聘教师36人公告",
       "url": "http://m.baoding.huatu.com/2026/0223/1700665.html"
     },
+    "http://m.baoding.huatu.com/2026/0223/1700665.html|c7467320c23cf615cf67ad267ac68001bdc3913031c2b203bab6a5fe3309d0eb": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:49",
+      "classification": "likely",
+      "content_hash": "c7467320c23cf615cf67ad267ac68001bdc3913031c2b203bab6a5fe3309d0eb",
+      "date": "2026-02-23",
+      "employment_terms": [],
+      "listing_context": "2026年度北京市丰台区职业教育中心学校雄安分校选聘教师36人公告 教师 2026年度北京市丰台区职业教育中心学校雄安分校选聘教师36人公告",
+      "matched_terms": [
+        "体检",
+        "公开招聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘教师",
+        "笔试",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [
+        "度北京市丰台区职业教育中心学校",
+        "全体教职员工接受北京市丰台区职业教育中心学校"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "政治",
+        "语文"
+      ],
+      "title": "2026年度北京市丰台区职业教育中心学校雄安分校选聘教师36人公告",
+      "url": "http://m.baoding.huatu.com/2026/0223/1700665.html"
+    },
     "http://m.baoding.huatu.com/2026/0223/1700665.html|c793bf5a712a3172812c0dc81c7053131539546b49b4b56d20421b0bf74f9f02": {
       "archived_at": "2026-09-08T05:02:29",
       "checked_at": "2026-09-07T21:44:43",
@@ -138698,6 +138931,56 @@
       "checked_at": "2026-07-11T19:43:47",
       "classification": "likely",
       "content_hash": "595a8e2d6bade7f9dd31cfa41b8c49cb8c226c6348778de401767da5f4ffc640",
+      "date": "2026-03-04",
+      "employment_terms": [],
+      "listing_context": "2026年保定市顺平县人力资源和社会保障局公开选聘高中教师20名公告 事业单位 2026年保定市顺平县人力资源和社会保障局公开选聘高中教师20名公告",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘工作人员",
+        "拟聘用",
+        "考察",
+        "资格复审",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "顺平县"
+      ],
+      "school_levels": [
+        "高中"
+      ],
+      "school_names": [
+        "取得报考岗位要求的高级中学",
+        "顺平县中学",
+        "如期取得毕业证等内容的学校",
+        "原顺平县实验中学"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "心理",
+        "思想政治",
+        "政治",
+        "语文"
+      ],
+      "title": "2026年保定市顺平县人力资源和社会保障局公开选聘高中教师20名公告",
+      "url": "http://m.baoding.huatu.com/2026/0304/1700786.html"
+    },
+    "http://m.baoding.huatu.com/2026/0304/1700786.html|5a14b408cfd0ae799a32f050ef00ec4fe2508791109cab7d2fea7903ecd795ec": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:48",
+      "classification": "likely",
+      "content_hash": "5a14b408cfd0ae799a32f050ef00ec4fe2508791109cab7d2fea7903ecd795ec",
       "date": "2026-03-04",
       "employment_terms": [],
       "listing_context": "2026年保定市顺平县人力资源和社会保障局公开选聘高中教师20名公告 事业单位 2026年保定市顺平县人力资源和社会保障局公开选聘高中教师20名公告",
@@ -164373,6 +164656,58 @@
       "title": "2026年北京四中雄安校区公开选聘第二批教职人员22名公告",
       "url": "http://m.baoding.huatu.com/2026/0305/1700789.html"
     },
+    "http://m.baoding.huatu.com/2026/0305/1700789.html|5da4e8d6f6c1c039c2c821f8ce0d13f804731884085e8653000332a03a8b6a68": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:47",
+      "classification": "confirmed",
+      "content_hash": "5da4e8d6f6c1c039c2c821f8ce0d13f804731884085e8653000332a03a8b6a68",
+      "date": "2026-03-05",
+      "employment_terms": [
+        "民办"
+      ],
+      "listing_context": "2026年北京四中雄安校区公开选聘第二批教职人员22名公告 2026年北京四中雄安校区公开选聘第二批教职人员22名公告",
+      "matched_terms": [
+        "事业单位编制",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "报名",
+        "招聘教师",
+        "拟聘用",
+        "笔试",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "初中",
+        "高中"
+      ],
+      "school_names": [
+        "北京四中",
+        "结合北京四中",
+        "国家级三等奖及以上荣誉可放宽至中学",
+        "如公办示范校或优质民办学校",
+        "有地市级及以上公办示范校或优质民办学校"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "心理",
+        "思想政治",
+        "政治",
+        "英语"
+      ],
+      "title": "2026年北京四中雄安校区公开选聘第二批教职人员22名公告",
+      "url": "http://m.baoding.huatu.com/2026/0305/1700789.html"
+    },
     "http://m.baoding.huatu.com/2026/0305/1700789.html|5dad8485f6883baedb6027c4af0c17ed2577aa8c62ca3f5bf7c72f27fd7ab262": {
       "archived_at": "2026-08-25T13:30:33",
       "checked_at": "2026-08-25T07:27:04",
@@ -189344,6 +189679,56 @@
       "checked_at": "2026-08-14T07:59:59",
       "classification": "confirmed",
       "content_hash": "48e730f8ef93306fe78e385d6e644a55ce02c8efa7b5a30acc19b74f12d2b87c",
+      "date": "2026-03-05",
+      "employment_terms": [
+        "民办"
+      ],
+      "listing_context": "2026年北京四中雄安校区第二实验学校公开选聘第二批教职人员11名公告 2026年北京四中雄安校区第二实验学校公开选聘第二批教职人员11名公告",
+      "matched_terms": [
+        "事业单位编制",
+        "体检",
+        "公开选聘",
+        "公示",
+        "报名",
+        "招聘教师",
+        "拟聘用",
+        "笔试",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "中学未细分"
+      ],
+      "school_names": [
+        "北京四中雄安校区第二实验学校",
+        "结合北京四中雄安校区第二实验学校",
+        "国家级三等奖及以上荣誉可放宽至中学",
+        "如公办示范校或优质民办学校",
+        "有地市级及以上公办示范校或优质民办学校"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "心理",
+        "思想政治",
+        "政治",
+        "英语"
+      ],
+      "title": "2026年北京四中雄安校区第二实验学校公开选聘第二批教职人员11名公告",
+      "url": "http://m.baoding.huatu.com/2026/0305/1700791.html"
+    },
+    "http://m.baoding.huatu.com/2026/0305/1700791.html|49d442b9c9a69e92086bc3146846044f7fdaca21c9c994f807aa0bea0c68df0e": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:46",
+      "classification": "confirmed",
+      "content_hash": "49d442b9c9a69e92086bc3146846044f7fdaca21c9c994f807aa0bea0c68df0e",
       "date": "2026-03-05",
       "employment_terms": [
         "民办"
@@ -227392,6 +227777,54 @@
       "title": "2026年保定市顺平县博文高级中学招聘教师33名公告",
       "url": "http://m.baoding.huatu.com/2026/0305/1700794.html"
     },
+    "http://m.baoding.huatu.com/2026/0305/1700794.html|ac765d659639a7d3422e664fcb9b5f9870fc548e451af1283ef9f717e2d45f89": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:45",
+      "classification": "needs_review",
+      "content_hash": "ac765d659639a7d3422e664fcb9b5f9870fc548e451af1283ef9f717e2d45f89",
+      "date": "2026-03-05",
+      "employment_terms": [],
+      "listing_context": "2026年保定市顺平县博文高级中学招聘教师33名公告 2026年保定市顺平县博文高级中学招聘教师33名公告",
+      "matched_terms": [
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "报名",
+        "招聘教师",
+        "选聘教师",
+        "面试"
+      ],
+      "regions": [
+        "顺平县"
+      ],
+      "school_levels": [
+        "高中"
+      ],
+      "school_names": [
+        "博文高级中学",
+        "博文高级中学是保定朗宸教育科技有限公司投资建设的一所民办全日制寄宿学校",
+        "是在当地政府正确领导和亲切关怀下建设的窗口学校",
+        "毕业学校",
+        "自选所应聘学科高中学"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "信息技术",
+        "化学",
+        "历史",
+        "地理",
+        "政治",
+        "数学",
+        "物理",
+        "生物",
+        "英语",
+        "语文"
+      ],
+      "title": "2026年保定市顺平县博文高级中学招聘教师33名公告",
+      "url": "http://m.baoding.huatu.com/2026/0305/1700794.html"
+    },
     "http://m.baoding.huatu.com/2026/0305/1700794.html|ac890b43d99e0c068bc17f7247442f3b58d702d0e1172ef7ce166ce9b949cb7d": {
       "archived_at": "2026-10-15T11:57:31",
       "checked_at": "2026-10-15T05:01:29",
@@ -254786,6 +255219,62 @@
       "title": "2026年北京师范大学保定实验学校公开招聘教师50名公告",
       "url": "http://m.baoding.huatu.com/2026/0326/1701064.html"
     },
+    "http://m.baoding.huatu.com/2026/0326/1701064.html|a11941252023999dec1ee9bf1881cd9ecb43276e692811e256a902d68415b2a4": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:44",
+      "classification": "likely",
+      "content_hash": "a11941252023999dec1ee9bf1881cd9ecb43276e692811e256a902d68415b2a4",
+      "date": "2026-03-26",
+      "employment_terms": [],
+      "listing_context": "2026年北京师范大学保定实验学校公开招聘教师50名公告 2026年北京师范大学保定实验学校公开招聘教师50名公告",
+      "matched_terms": [
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "报名",
+        "招聘工作人员",
+        "招聘教师",
+        "拟聘用",
+        "笔试",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "保定市"
+      ],
+      "school_levels": [
+        "初中"
+      ],
+      "school_names": [
+        "北京师范大学保定实验学校",
+        "北京师范大学保定实验学校是一所九年一贯制公办学校",
+        "具体以报考学校",
+        "以报考学校",
+        "考核形式以报考学校"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "化学",
+        "历史",
+        "地理",
+        "心理",
+        "数学",
+        "物理",
+        "生物",
+        "英语",
+        "语文",
+        "道德与法治"
+      ],
+      "title": "2026年北京师范大学保定实验学校公开招聘教师50名公告",
+      "url": "http://m.baoding.huatu.com/2026/0326/1701064.html"
+    },
     "http://m.baoding.huatu.com/2026/0326/1701064.html|a11ca595661237ded2256fb2bb242b313619b07984f69bef4f5a533f6a8c9633": {
       "archived_at": "2026-09-09T21:06:58",
       "checked_at": "2026-09-09T16:52:00",
@@ -271081,13 +271570,13 @@
       "url": "http://m.baoding.huatu.com/2026/0429/1707815.html"
     },
     "http://m.baoding.huatu.com/2026/0429/1707815.html|383e35c87c0d5eb15a8fc0c1d608805400ebeb0a6d1b98f33369dbca28090a79": {
-      "archived_at": "2026-08-08T13:29:19",
-      "checked_at": "2026-08-08T07:31:30",
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:43",
       "classification": "likely",
       "content_hash": "383e35c87c0d5eb15a8fc0c1d608805400ebeb0a6d1b98f33369dbca28090a79",
       "date": "2026-04-29",
       "employment_terms": [],
-      "listing_context": "2026年保定市唐县教育和体育局公开选聘高中教师15名公告 2026年保定市唐县教育和体育局公开选聘高中教师15名公告",
+      "listing_context": "2026年保定市唐县教育和体育局公开选聘高中教师15名公告 事业单位 2026年保定市唐县教育和体育局公开选聘高中教师15名公告",
       "matched_terms": [
         "事业单位人事管理条例",
         "事业单位公开招聘",
@@ -304551,6 +305040,60 @@
       "title": "2026年北京师范大学保定实验学校选聘教师30名（事业编）公告",
       "url": "http://m.baoding.huatu.com/2026/0609/1711969.html"
     },
+    "http://m.baoding.huatu.com/2026/0609/1711969.html|9e260bf879fbbe331102595bf5f3bfc9c5d9833ec41e8d53123cdac376a33728": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:42",
+      "classification": "likely",
+      "content_hash": "9e260bf879fbbe331102595bf5f3bfc9c5d9833ec41e8d53123cdac376a33728",
+      "date": "2026-06-09",
+      "employment_terms": [],
+      "listing_context": "2026年北京师范大学保定实验学校选聘教师30名（事业编）公告 2026年北京师范大学保定实验学校选聘教师30名（事业编）公告",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘工作人员",
+        "拟聘用",
+        "教育事业单位",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "保定市"
+      ],
+      "school_levels": [
+        "中学未细分"
+      ],
+      "school_names": [
+        "北京师范大学保定实验学校",
+        "为满足北京师范大学保定实验学校",
+        "现为北京师范大学保定实验学校",
+        "旭阳路158号北京师范大学保定实验学校",
+        "北师大保定实验学校"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "心理",
+        "思想政治",
+        "政治",
+        "科学",
+        "语文"
+      ],
+      "title": "2026年北京师范大学保定实验学校选聘教师30名（事业编）公告",
+      "url": "http://m.baoding.huatu.com/2026/0609/1711969.html"
+    },
     "http://m.baoding.huatu.com/2026/0609/1711969.html|9f8159434288288461f00de8864a4520c80d06b9fa7ccd7b493061b7a7e0d1f5": {
       "archived_at": "2026-11-30T08:52:55",
       "checked_at": "2026-11-29T20:48:50",
@@ -332602,8 +333145,8 @@
       "url": "http://m.baoding.huatu.com/2026/0709/1712444.html"
     },
     "http://m.baoding.huatu.com/2026/0709/1712444.html|d5d32d9f549193e12e4f4cccdf27d9734e31f3eadb99b08fa35a9329e4bc83af": {
-      "archived_at": "2026-09-04T16:34:31",
-      "checked_at": "2026-09-04T11:36:20",
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:41",
       "classification": "confirmed",
       "content_hash": "d5d32d9f549193e12e4f4cccdf27d9734e31f3eadb99b08fa35a9329e4bc83af",
       "date": "2026-07-09",
@@ -346605,6 +347148,57 @@
       "checked_at": "2026-11-05T07:12:53",
       "classification": "likely",
       "content_hash": "a705ef0d8b0f7465e86de1cad7ff2b9a185ee7caaa9de48f29d7ae9697a3568d",
+      "date": "2026-08-11",
+      "employment_terms": [],
+      "listing_context": "2026年保定安国市、定兴县公开选聘高中教师28名公告 2026年保定安国市、定兴县公开选聘高中教师28名公告",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘工作人员",
+        "拟聘用",
+        "教育事业单位",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "定兴县",
+        "安国市"
+      ],
+      "school_levels": [
+        "高中"
+      ],
+      "school_names": [
+        "具有报考岗位要求的高级中学",
+        "河北安国中学"
+      ],
+      "source": "华图－保定招考",
+      "source_type": "aggregator",
+      "source_url": "https://m.baoding.huatu.com/",
+      "subjects": [
+        "心理",
+        "思想政治",
+        "政治",
+        "语文"
+      ],
+      "title": "2026年保定安国市、定兴县公开选聘高中教师28名公告",
+      "url": "http://m.baoding.huatu.com/2026/0811/1712938.html"
+    },
+    "http://m.baoding.huatu.com/2026/0811/1712938.html|a749bf1b63be5d8202723e44c46219cf0b89161b0e81760e04724a6a20178490": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:40",
+      "classification": "likely",
+      "content_hash": "a749bf1b63be5d8202723e44c46219cf0b89161b0e81760e04724a6a20178490",
       "date": "2026-08-11",
       "employment_terms": [],
       "listing_context": "2026年保定安国市、定兴县公开选聘高中教师28名公告 2026年保定安国市、定兴县公开选聘高中教师28名公告",
@@ -486353,6 +486947,44 @@
       "title": "重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
       "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470595730961408"
     },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470595730961408|e4a1100b2958df2443c9dcbe9cd2cd74a37f602f00a08424622b3b71292c9470": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:38",
+      "classification": "uncertain",
+      "content_hash": "e4a1100b2958df2443c9dcbe9cd2cd74a37f602f00a08424622b3b71292c9470",
+      "date": "2026-11-20",
+      "employment_terms": [],
+      "listing_context": "重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "体检",
+        "公开招聘",
+        "公示",
+        "报名",
+        "招聘工作人员",
+        "校园招聘",
+        "笔试",
+        "聘用制",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "初中"
+      ],
+      "school_names": [],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [
+        "思想政治",
+        "政治",
+        "科学",
+        "计算机"
+      ],
+      "title": "重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470595730961408"
+    },
     "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470607417864192|8724d713d2d5d1cea09a859435c715d2c4602e9557c385a308ac145439979cb2": {
       "archived_at": "2026-11-26T21:51:04",
       "checked_at": "2026-11-26T08:46:59",
@@ -486876,6 +487508,48 @@
         "校园招聘",
         "笔试",
         "考察",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [
+        "心理",
+        "思想政治",
+        "政治",
+        "科学"
+      ],
+      "title": "河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470655495861248"
+    },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470655495861248|2f9a5e4023a05a3580e170b314a1251cd6c58fc84adc38da17be0dfad6c3cedd": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:36",
+      "classification": "uncertain",
+      "content_hash": "2f9a5e4023a05a3580e170b314a1251cd6c58fc84adc38da17be0dfad6c3cedd",
+      "date": "2026-11-25",
+      "employment_terms": [],
+      "listing_context": "河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "体检",
+        "公开招聘",
+        "公示",
+        "员额制",
+        "报名",
+        "招聘工作人员",
+        "拟聘用",
+        "校园招聘",
+        "笔试",
+        "考察",
+        "聘用制",
         "递补",
         "面试"
       ],
@@ -487563,6 +488237,54 @@
       "title": "石家庄敬业中学招聘公告 即将截止 河北 · 教师",
       "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470662426426368"
     },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470662426426368|fe70024c7e534d1ffad4ffbc454c974446fb9f63df5b07ffc1b0e3c42b377767": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:35",
+      "classification": "uncertain",
+      "content_hash": "fe70024c7e534d1ffad4ffbc454c974446fb9f63df5b07ffc1b0e3c42b377767",
+      "date": "2026-11-23",
+      "employment_terms": [],
+      "listing_context": "石家庄敬业中学招聘公告 即将截止 河北 · 教师 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "体检",
+        "公开招聘",
+        "报名",
+        "招聘工作人员",
+        "校园招聘",
+        "聘用制",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "初中",
+        "高中"
+      ],
+      "school_names": [
+        "石家庄敬业中学",
+        "特色鲜明的全日制民办完全中学",
+        "大力推进学校",
+        "待遇高于同类学校"
+      ],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [
+        "化学",
+        "历史",
+        "地理",
+        "政治",
+        "数学",
+        "物理",
+        "生物",
+        "科学",
+        "英语",
+        "语文"
+      ],
+      "title": "石家庄敬业中学招聘公告 即将截止 河北 · 教师",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470662426426368"
+    },
     "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470674797786112|9b655dc7473a87913b1d972da4add900a5b44919bb5bfc243bdd9ed6e94f5bd6": {
       "archived_at": "2026-11-25T09:00:44",
       "checked_at": "2026-11-24T22:42:50",
@@ -488168,6 +488890,44 @@
       "title": "天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗",
       "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470678144580608"
     },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470678144580608|c1a42056ed501ebb2e58a6476e343cb03796fb318bd97b19988bc99510556b55": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:34",
+      "classification": "uncertain",
+      "content_hash": "c1a42056ed501ebb2e58a6476e343cb03796fb318bd97b19988bc99510556b55",
+      "date": "2026-11-23",
+      "employment_terms": [
+        "劳务派遣"
+      ],
+      "listing_context": "天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "体检",
+        "公开招聘",
+        "公示",
+        "报名",
+        "招聘工作人员",
+        "校园招聘",
+        "考察",
+        "聘用制",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [
+        "心理",
+        "政治"
+      ],
+      "title": "天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470678144580608"
+    },
     "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470683023080448|147d2344bb928d65567434d3241a8c76773166d05c1d47610e4f9b8011f65d80": {
       "archived_at": "2026-11-25T09:00:44",
       "checked_at": "2026-11-24T22:42:41",
@@ -488318,6 +489078,36 @@
         "报名",
         "招聘工作人员",
         "校园招聘"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [],
+      "title": "航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470683807414272"
+    },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470683807414272|e6ae972471e9d79499f62274f90fdad0ff6a77af5556b201f76b993b9f4b9a27": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:33",
+      "classification": "uncertain",
+      "content_hash": "e6ae972471e9d79499f62274f90fdad0ff6a77af5556b201f76b993b9f4b9a27",
+      "date": "2026-11-24",
+      "employment_terms": [],
+      "listing_context": "航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "体检",
+        "公开招聘",
+        "报名",
+        "招聘工作人员",
+        "校园招聘",
+        "聘用制"
       ],
       "regions": [
         "雄安新区"
@@ -488508,6 +489298,72 @@
       "subjects": [],
       "title": "雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等",
       "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470700795656192"
+    },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470700795656192|7e1f837cd90d0ecb1d434a673d0d21e2c44ac4b046826240db655e62ec24d472": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:32",
+      "classification": "uncertain",
+      "content_hash": "7e1f837cd90d0ecb1d434a673d0d21e2c44ac4b046826240db655e62ec24d472",
+      "date": "2026-11-24",
+      "employment_terms": [
+        "购买服务"
+      ],
+      "listing_context": "雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "公开招聘",
+        "报名",
+        "招聘工作人员",
+        "校园招聘",
+        "考察",
+        "聘用制",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [],
+      "title": "雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470700795656192"
+    },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470700809548801|11de4551909e9ebad2affb07a578ac5804dab735a8115658f70f3ab95613ac7d": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:31",
+      "classification": "uncertain",
+      "content_hash": "11de4551909e9ebad2affb07a578ac5804dab735a8115658f70f3ab95613ac7d",
+      "date": "2026-11-24",
+      "employment_terms": [
+        "购买服务"
+      ],
+      "listing_context": "雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "公开招聘",
+        "报名",
+        "招聘工作人员",
+        "校园招聘",
+        "考察",
+        "聘用制",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [],
+      "title": "雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470700809548801"
     },
     "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470700809548801|6b11c8dd8c8c3c2c396a3f6a83ed9108e220341c990035b3b7c1b462c2038324": {
       "archived_at": "2026-11-30T08:52:55",
@@ -488880,6 +489736,40 @@
       ],
       "regions": [
         "地区待核实"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [
+        "政治",
+        "科学"
+      ],
+      "title": "石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470704627937280"
+    },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470704627937280|e5e836b3be342c27ba109ad8de03d5af75d306e9f54cbda723ec04e63ab36bf9": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:30",
+      "classification": "uncertain",
+      "content_hash": "e5e836b3be342c27ba109ad8de03d5af75d306e9f54cbda723ec04e63ab36bf9",
+      "date": "2026-11-25",
+      "employment_terms": [
+        "购买服务"
+      ],
+      "listing_context": "石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "公开招聘",
+        "报名",
+        "招聘工作人员",
+        "校园招聘",
+        "聘用制"
+      ],
+      "regions": [
+        "雄安新区"
       ],
       "school_levels": [
         "学段待核实"
@@ -489600,6 +490490,35 @@
       "title": "蠡县城乡发展集团有限公司2026年公开招聘劳务派遣工作人员公告 即将报名 河北 · 国企",
       "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470729104324608"
     },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470745064700928|1ded34527a5282877e9168a3ef5a5d3b989540e1e87f4857812172ea7745e3c4": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:28",
+      "classification": "uncertain",
+      "content_hash": "1ded34527a5282877e9168a3ef5a5d3b989540e1e87f4857812172ea7745e3c4",
+      "date": "2026-11-27",
+      "employment_terms": [],
+      "listing_context": "雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "公开招聘",
+        "报名",
+        "招聘工作人员",
+        "校园招聘",
+        "聘用制"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [],
+      "title": "雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470745064700928"
+    },
     "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470745064700928|87f8a30de6d5a3379ab10b01e2972825c6c224d461329dc488782f43ff58e244": {
       "archived_at": "2026-11-30T08:52:55",
       "checked_at": "2026-11-29T20:48:28",
@@ -489746,6 +490665,40 @@
       "title": "安国市卫生健康局2026年安国市医院招聘聘用人员的公告 即将报名 河北 · 事业单位",
       "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470768780343296"
     },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470768783750144|69caaf8aaaff5aec809ac5648d7c3cd4bee2f18b27c1773a9a0da3a7a82f51ab": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:29",
+      "classification": "uncertain",
+      "content_hash": "69caaf8aaaff5aec809ac5648d7c3cd4bee2f18b27c1773a9a0da3a7a82f51ab",
+      "date": "2026-11-25",
+      "employment_terms": [
+        "劳务派遣"
+      ],
+      "listing_context": "张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "报名",
+        "招聘工作人员",
+        "校园招聘",
+        "聘用制",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [],
+      "title": "张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470768783750144"
+    },
     "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470768783750144|ad2e2de484ea16df3c2906cae176c00f849889f33a8c763254cd5d79c28402f2": {
       "archived_at": "2026-11-30T08:52:55",
       "checked_at": "2026-11-29T20:48:32",
@@ -489841,6 +490794,197 @@
       ],
       "title": "中建三局第一建设工程有限责任公司2027届校园招聘 正在报名 北京 · 国企",
       "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470801459474432"
+    },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470810841871360|a0498e5ae7acaaa6d7a0436f988267aeac5aa8bf1b75ba0021409e3310b4a293": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:27",
+      "classification": "uncertain",
+      "content_hash": "a0498e5ae7acaaa6d7a0436f988267aeac5aa8bf1b75ba0021409e3310b4a293",
+      "date": "2026-12-07",
+      "employment_terms": [
+        "聘用制"
+      ],
+      "listing_context": "2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "体检",
+        "公开招聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘工作人员",
+        "拟聘用",
+        "校园招聘",
+        "笔试",
+        "考察",
+        "聘用制",
+        "资格复审",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "保定市"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [
+        "具有普通高等学校",
+        "现役军人或者在读的全日制普通高等学校"
+      ],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [
+        "心理",
+        "政治",
+        "计算机"
+      ],
+      "title": "2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470810841871360"
+    },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470811203892224|fff6767d979b0f48831fb11fec5a75d252cdd9c40e62361e3f90bc6054c897e1": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:26",
+      "classification": "uncertain",
+      "content_hash": "fff6767d979b0f48831fb11fec5a75d252cdd9c40e62361e3f90bc6054c897e1",
+      "date": "2026-11-30",
+      "employment_terms": [],
+      "listing_context": "雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "体检",
+        "公开招聘",
+        "报名",
+        "招聘工作人员",
+        "校园招聘",
+        "聘用制",
+        "面试"
+      ],
+      "regions": [
+        "高新区",
+        "雄安新区"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [
+        "心理"
+      ],
+      "title": "雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470811203892224"
+    },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470814482527232|dda5b1659bd981246a3624b4c82536cd556101178a0d92f47d77a5d67840cd47": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:25",
+      "classification": "uncertain",
+      "content_hash": "dda5b1659bd981246a3624b4c82536cd556101178a0d92f47d77a5d67840cd47",
+      "date": "2026-11-30",
+      "employment_terms": [],
+      "listing_context": "中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "体检",
+        "公开招聘",
+        "报名",
+        "招聘工作人员",
+        "校园招聘",
+        "笔试",
+        "聘用制",
+        "资格复审",
+        "面试"
+      ],
+      "regions": [
+        "雄安新区"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [
+        "政治"
+      ],
+      "title": "中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470814482527232"
+    },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470816632108056|3f03bce83802279c164a9cb266f7632c48aa49f708db595d9524ba7b940e7e45": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:23",
+      "classification": "uncertain",
+      "content_hash": "3f03bce83802279c164a9cb266f7632c48aa49f708db595d9524ba7b940e7e45",
+      "date": "2026-11-30",
+      "employment_terms": [],
+      "listing_context": "河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "体检",
+        "公开招聘",
+        "公示",
+        "报名",
+        "招聘工作人员",
+        "校园招聘",
+        "笔试",
+        "聘用制",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "高新区",
+        "雄安新区"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [
+        "心理",
+        "政治"
+      ],
+      "title": "河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470816632108056"
+    },
+    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470817618294784|399204ae7f5c45e2f5a5bc5b7a6ec84c6c0d795069753e89756044ca8a78421d": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:22",
+      "classification": "uncertain",
+      "content_hash": "399204ae7f5c45e2f5a5bc5b7a6ec84c6c0d795069753e89756044ca8a78421d",
+      "date": "2026-11-30",
+      "employment_terms": [],
+      "listing_context": "中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
+      "matched_terms": [
+        "人才引进",
+        "体检",
+        "公开招聘",
+        "报名",
+        "招聘工作人员",
+        "校园招聘",
+        "聘用制",
+        "面试"
+      ],
+      "regions": [
+        "高新区",
+        "雄安新区"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [],
+      "source": "粉笔－河北招考",
+      "source_type": "aggregator",
+      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
+      "subjects": [
+        "化学",
+        "科学",
+        "英语"
+      ],
+      "title": "中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企",
+      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470817618294784"
     },
     "https://m.bd.bendibao.com/job/36128.shtm|1bda524268824074940191c462dd64b156eab7fd0337ef41afb034c568e697ca": {
       "archived_at": "2026-07-04T19:46:50",
@@ -490750,8 +491894,8 @@
       "url": "https://m.bd.bendibao.com/job/36433.shtm"
     },
     "https://m.bd.bendibao.com/job/36433.shtm|941ca04989d0ee0e4cd7289899e450cbcd96ea6cfab3fb8880eed9070b0addd4": {
-      "archived_at": "2026-11-29T07:52:08",
-      "checked_at": "2026-11-28T08:18:04",
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:19",
       "classification": "likely",
       "content_hash": "941ca04989d0ee0e4cd7289899e450cbcd96ea6cfab3fb8880eed9070b0addd4",
       "date": "2026-06-10",
@@ -490770,7 +491914,6 @@
       ],
       "school_names": [],
       "source": "保定本地宝－事业单位招聘",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [],
@@ -491021,8 +492164,8 @@
       "url": "https://m.bd.bendibao.com/job/36471.shtm"
     },
     "https://m.bd.bendibao.com/job/36471.shtm|941ca04989d0ee0e4cd7289899e450cbcd96ea6cfab3fb8880eed9070b0addd4": {
-      "archived_at": "2026-11-29T07:52:08",
-      "checked_at": "2026-11-28T08:18:03",
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-30T08:52:18",
       "classification": "needs_review",
       "content_hash": "941ca04989d0ee0e4cd7289899e450cbcd96ea6cfab3fb8880eed9070b0addd4",
       "date": "2026-06-16",
@@ -491041,7 +492184,6 @@
       ],
       "school_names": [],
       "source": "保定本地宝－事业单位招聘",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [],
@@ -509230,6 +510372,47 @@
       "title": "已下线 河北省保定市市直普通高中2023年11月公开选聘63名教师公告 共2个职位 招若干人 2023-11-23发布 保定",
       "url": "https://www.gaoxiaojob.com/announcement/detail/164229.html"
     },
+    "https://www.gaoxiaojob.com/announcement/detail/164229.html|e0ad37345e6e67dd88182d17d013030263bcda560056a6b0245ab660dfcd791b": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-28T20:29:35",
+      "classification": "likely",
+      "content_hash": "e0ad37345e6e67dd88182d17d013030263bcda560056a6b0245ab660dfcd791b",
+      "date": "2023-11-23",
+      "employment_terms": [],
+      "listing_context": "已下线 河北省保定市市直普通高中2023年11月公开选聘63名教师公告 共2个职位 招若干人 2023-11-23发布 保定 已下线 河北省保定市市直普通高中2023年11月公开选聘63名教师公告 共2个职位 招若干人 2023-11-23发布 保定",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "报名",
+        "招聘工作人员",
+        "招聘教师",
+        "拟聘用",
+        "校园招聘",
+        "考察",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "市直"
+      ],
+      "school_levels": [
+        "高中"
+      ],
+      "school_names": [],
+      "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
+      "source_type": "aggregator",
+      "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
+      "subjects": [],
+      "title": "已下线 河北省保定市市直普通高中2023年11月公开选聘63名教师公告 共2个职位 招若干人 2023-11-23发布 保定",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/164229.html"
+    },
     "https://www.gaoxiaojob.com/announcement/detail/164229.html|e0b29d380ddcb1ee343f2318f9f5e198a4d9185e49bd9b563b75b37dd1f6f807": {
       "archived_at": "2026-08-12T14:00:50",
       "checked_at": "2026-08-11T19:36:31",
@@ -521055,6 +522238,49 @@
       "title": "已下线 河北省保定市教育局14家市直教育事业单位2026年选聘教师公告 共6个职位 招若干人 06-09发布 保定",
       "url": "https://www.gaoxiaojob.com/announcement/detail/406939.html"
     },
+    "https://www.gaoxiaojob.com/announcement/detail/406939.html|b248c4a7e38fd871794aa741f9b880ee6f02e700de9fb7d997efc16c86213332": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-28T20:29:34",
+      "classification": "likely",
+      "content_hash": "b248c4a7e38fd871794aa741f9b880ee6f02e700de9fb7d997efc16c86213332",
+      "date": "2026-06-09",
+      "employment_terms": [],
+      "listing_context": "已下线 河北省保定市教育局14家市直教育事业单位2026年选聘教师公告 共6个职位 招若干人 06-09发布 保定 已下线 河北省保定市教育局14家市直教育事业单位2026年选聘教师公告 共6个职位 招若干人 06-09发布 保定",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘工作人员",
+        "拟聘用",
+        "教育事业单位",
+        "校园招聘",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "市直"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [],
+      "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
+      "source_type": "aggregator",
+      "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
+      "subjects": [],
+      "title": "已下线 河北省保定市教育局14家市直教育事业单位2026年选聘教师公告 共6个职位 招若干人 06-09发布 保定",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/406939.html"
+    },
     "https://www.gaoxiaojob.com/announcement/detail/406939.html|b2ec1b10ab8b3f9d9afd67571bcbdddf431f025ca59885d5c2a0036636952dcd": {
       "archived_at": "2026-09-24T17:29:38",
       "checked_at": "2026-09-24T12:06:35",
@@ -532491,6 +533717,50 @@
       ],
       "school_names": [],
       "source": "高校人才网－保定市教育局专区",
+      "source_type": "aggregator",
+      "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
+      "subjects": [],
+      "title": "河北省安国市、定兴县2026年8月公开选聘28名高中教师公告",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/422778.html"
+    },
+    "https://www.gaoxiaojob.com/announcement/detail/422778.html|8005939db27b9bf579d2cfccc429c98356fada32d28420c7905d803396b6a8e1": {
+      "archived_at": "2026-12-01T02:56:13",
+      "checked_at": "2026-11-28T20:29:33",
+      "classification": "likely",
+      "content_hash": "8005939db27b9bf579d2cfccc429c98356fada32d28420c7905d803396b6a8e1",
+      "date": "2026-08-12",
+      "employment_terms": [],
+      "listing_context": "河北省安国市、定兴县2026年8月公开选聘28名高中教师公告 已下线 高中英语教师-定兴县第三中学 08-12发布 本科 招2人 面议 河北-保定 河北省安国市、定兴县2026年8月公开选聘28名高中教师公告",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘工作人员",
+        "招聘教师",
+        "拟聘用",
+        "校园招聘",
+        "考察",
+        "资格复审",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "定兴县",
+        "安国市"
+      ],
+      "school_levels": [
+        "高中"
+      ],
+      "school_names": [],
+      "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [],
@@ -546817,9 +548087,9 @@
   "initialized": true,
   "items": {
     "http://m.baoding.huatu.com/2025/0815/1555604.html": {
-      "checked_at": "2026-11-30T08:52:53",
+      "checked_at": "2026-12-01T02:56:11",
       "classification": "likely",
-      "content_hash": "afc0e193bbf13d0477ef993fb487fc3c06586f0c96155607974a2d85256d72e4",
+      "content_hash": "8377dd772ec68ada1a56e2e90b1768019d3026c1d766451c66f08d43381ef66d",
       "date": "2025-08-15",
       "employment_terms": [
         "人事代理",
@@ -546865,9 +548135,9 @@
       "url": "http://m.baoding.huatu.com/2025/0815/1555604.html"
     },
     "http://m.baoding.huatu.com/2025/0821/1555723.html": {
-      "checked_at": "2026-11-30T08:52:52",
+      "checked_at": "2026-12-01T02:56:11",
       "classification": "likely",
-      "content_hash": "e8208eb0c6a3b76ee941f48ca48f9f86269b6fbafeab8c980fbbf65e1c4e17b6",
+      "content_hash": "cdeb61ca538e64c40cf21de70fa2d785a4c5e1d51531c8d5a6b7d3065badfaf1",
       "date": "2025-08-21",
       "employment_terms": [],
       "listing_context": "2025年保定市蠡县公开招聘教师80人公告 教师 2025年保定市蠡县公开招聘教师80人公告",
@@ -546915,9 +548185,9 @@
       "url": "http://m.baoding.huatu.com/2025/0821/1555723.html"
     },
     "http://m.baoding.huatu.com/2026/0114/1658040.html": {
-      "checked_at": "2026-11-30T08:52:51",
+      "checked_at": "2026-12-01T02:56:10",
       "classification": "likely",
-      "content_hash": "0ee199d40329c21a7cd4e9efcb0074f6a319e6e8fea26e8bdfa0d28d496a4580",
+      "content_hash": "1bd3b79f400c8581b268949877c2871e70ccad14228d86fca855a03c6fd0e7a8",
       "date": "2026-01-14",
       "employment_terms": [],
       "listing_context": "2026年保定市高碑店一中选聘教师20名公告 教师 2026年保定市高碑店一中选聘教师20名公告",
@@ -546935,6 +548205,7 @@
         "招聘工作人员",
         "招聘教师",
         "拟聘用",
+        "笔试",
         "考察",
         "选聘教师",
         "递补",
@@ -546964,9 +548235,9 @@
       "url": "http://m.baoding.huatu.com/2026/0114/1658040.html"
     },
     "http://m.baoding.huatu.com/2026/0223/1700663.html": {
-      "checked_at": "2026-11-30T08:52:50",
+      "checked_at": "2026-12-01T02:56:09",
       "classification": "confirmed",
-      "content_hash": "eb8b8b2f4239df8922ab35d7331bf33b7e03dc3249545fe12ae95cb26697c5d3",
+      "content_hash": "b3febb4b4c69c1991c1ed941daadede36bbda5307e0a7f8a3da894f8f263c937",
       "date": "2026-02-23",
       "employment_terms": [],
       "listing_context": "2026年度河北雄安新区新建片区学校选聘教师30名公告 教师 2026年度河北雄安新区新建片区学校选聘教师30名公告",
@@ -547008,9 +548279,9 @@
       "url": "http://m.baoding.huatu.com/2026/0223/1700663.html"
     },
     "http://m.baoding.huatu.com/2026/0223/1700665.html": {
-      "checked_at": "2026-11-30T08:52:49",
+      "checked_at": "2026-12-01T02:56:08",
       "classification": "likely",
-      "content_hash": "c7467320c23cf615cf67ad267ac68001bdc3913031c2b203bab6a5fe3309d0eb",
+      "content_hash": "0570e3a20e991d95356d9b69a18defd11212254f7f893be25d5a9c3f55da40e8",
       "date": "2026-02-23",
       "employment_terms": [],
       "listing_context": "2026年度北京市丰台区职业教育中心学校雄安分校选聘教师36人公告 教师 2026年度北京市丰台区职业教育中心学校雄安分校选聘教师36人公告",
@@ -547049,9 +548320,9 @@
       "url": "http://m.baoding.huatu.com/2026/0223/1700665.html"
     },
     "http://m.baoding.huatu.com/2026/0304/1700786.html": {
-      "checked_at": "2026-11-30T08:52:48",
+      "checked_at": "2026-12-01T02:56:07",
       "classification": "likely",
-      "content_hash": "5a14b408cfd0ae799a32f050ef00ec4fe2508791109cab7d2fea7903ecd795ec",
+      "content_hash": "ae707563aa6b70add793208f6bf34711649d1eb68f32bd155110ed40f5ca22c2",
       "date": "2026-03-04",
       "employment_terms": [],
       "listing_context": "2026年保定市顺平县人力资源和社会保障局公开选聘高中教师20名公告 事业单位 2026年保定市顺平县人力资源和社会保障局公开选聘高中教师20名公告",
@@ -547098,9 +548369,9 @@
       "url": "http://m.baoding.huatu.com/2026/0304/1700786.html"
     },
     "http://m.baoding.huatu.com/2026/0305/1700789.html": {
-      "checked_at": "2026-11-30T08:52:47",
+      "checked_at": "2026-12-01T02:56:06",
       "classification": "confirmed",
-      "content_hash": "5da4e8d6f6c1c039c2c821f8ce0d13f804731884085e8653000332a03a8b6a68",
+      "content_hash": "8c75a74e9a78254a1fa85f37ddc7f51883ce9f695ad93b8748aeb2d395bbda36",
       "date": "2026-03-05",
       "employment_terms": [
         "民办"
@@ -547149,9 +548420,9 @@
       "url": "http://m.baoding.huatu.com/2026/0305/1700789.html"
     },
     "http://m.baoding.huatu.com/2026/0305/1700791.html": {
-      "checked_at": "2026-11-30T08:52:46",
+      "checked_at": "2026-12-01T02:56:05",
       "classification": "confirmed",
-      "content_hash": "49d442b9c9a69e92086bc3146846044f7fdaca21c9c994f807aa0bea0c68df0e",
+      "content_hash": "3c4c64fc093d5f422602b187fc0f50844f186a76cdea3ce86701434c1b8b3ccc",
       "date": "2026-03-05",
       "employment_terms": [
         "民办"
@@ -547198,9 +548469,9 @@
       "url": "http://m.baoding.huatu.com/2026/0305/1700791.html"
     },
     "http://m.baoding.huatu.com/2026/0305/1700794.html": {
-      "checked_at": "2026-11-30T08:52:45",
+      "checked_at": "2026-12-01T02:56:04",
       "classification": "needs_review",
-      "content_hash": "ac765d659639a7d3422e664fcb9b5f9870fc548e451af1283ef9f717e2d45f89",
+      "content_hash": "0c1ba70e1e5ca5676dbc44a4fea774005377fba90d5ed74198bf363738d5791d",
       "date": "2026-03-05",
       "employment_terms": [],
       "listing_context": "2026年保定市顺平县博文高级中学招聘教师33名公告 2026年保定市顺平县博文高级中学招聘教师33名公告",
@@ -547245,9 +548516,9 @@
       "url": "http://m.baoding.huatu.com/2026/0305/1700794.html"
     },
     "http://m.baoding.huatu.com/2026/0326/1701064.html": {
-      "checked_at": "2026-11-30T08:52:44",
+      "checked_at": "2026-12-01T02:56:03",
       "classification": "likely",
-      "content_hash": "a11941252023999dec1ee9bf1881cd9ecb43276e692811e256a902d68415b2a4",
+      "content_hash": "07ca45c0a2b9f5229cce5a4918d40f91dcdab736cc5101d9b85b9d1ae40a2bee",
       "date": "2026-03-26",
       "employment_terms": [],
       "listing_context": "2026年北京师范大学保定实验学校公开招聘教师50名公告 2026年北京师范大学保定实验学校公开招聘教师50名公告",
@@ -547263,7 +548534,6 @@
         "招聘教师",
         "拟聘用",
         "笔试",
-        "资格复审",
         "选聘教师",
         "递补",
         "面试"
@@ -547300,9 +548570,9 @@
       "url": "http://m.baoding.huatu.com/2026/0326/1701064.html"
     },
     "http://m.baoding.huatu.com/2026/0429/1707815.html": {
-      "checked_at": "2026-11-30T08:52:43",
+      "checked_at": "2026-12-01T02:56:02",
       "classification": "likely",
-      "content_hash": "383e35c87c0d5eb15a8fc0c1d608805400ebeb0a6d1b98f33369dbca28090a79",
+      "content_hash": "0c5eb427a480aa9c7794064412819a6228735b861b9f05dfebf2852053036393",
       "date": "2026-04-29",
       "employment_terms": [],
       "listing_context": "2026年保定市唐县教育和体育局公开选聘高中教师15名公告 事业单位 2026年保定市唐县教育和体育局公开选聘高中教师15名公告",
@@ -547350,9 +548620,9 @@
       "url": "http://m.baoding.huatu.com/2026/0429/1707815.html"
     },
     "http://m.baoding.huatu.com/2026/0609/1711969.html": {
-      "checked_at": "2026-11-30T08:52:42",
+      "checked_at": "2026-12-01T02:56:01",
       "classification": "likely",
-      "content_hash": "9e260bf879fbbe331102595bf5f3bfc9c5d9833ec41e8d53123cdac376a33728",
+      "content_hash": "79b5575c7f7b5da429280ab8d27a64df58828e8d06db8bd7ef0c488ee2cf9a2c",
       "date": "2026-06-09",
       "employment_terms": [],
       "listing_context": "2026年北京师范大学保定实验学校选聘教师30名（事业编）公告 2026年北京师范大学保定实验学校选聘教师30名（事业编）公告",
@@ -547403,9 +548673,9 @@
       "url": "http://m.baoding.huatu.com/2026/0609/1711969.html"
     },
     "http://m.baoding.huatu.com/2026/0709/1712444.html": {
-      "checked_at": "2026-11-30T08:52:41",
+      "checked_at": "2026-12-01T02:56:00",
       "classification": "confirmed",
-      "content_hash": "d5d32d9f549193e12e4f4cccdf27d9734e31f3eadb99b08fa35a9329e4bc83af",
+      "content_hash": "8ca179d58e01b0ad7ba009b62f94a8c7d0a501b12cc6fe394112e0bdd6d225f2",
       "date": "2026-07-09",
       "employment_terms": [],
       "listing_context": "2026年河北阜平中学公开选聘高中教师10名公告 2026年河北阜平中学公开选聘高中教师10名公告",
@@ -547454,9 +548724,9 @@
       "url": "http://m.baoding.huatu.com/2026/0709/1712444.html"
     },
     "http://m.baoding.huatu.com/2026/0811/1712938.html": {
-      "checked_at": "2026-11-30T08:52:40",
+      "checked_at": "2026-12-01T02:56:00",
       "classification": "likely",
-      "content_hash": "a749bf1b63be5d8202723e44c46219cf0b89161b0e81760e04724a6a20178490",
+      "content_hash": "0e560a877c272f4acdcd8d9679877d03b874bc51ef765878527366ecef8b6ce4",
       "date": "2026-08-11",
       "employment_terms": [],
       "listing_context": "2026年保定安国市、定兴县公开选聘高中教师28名公告 2026年保定安国市、定兴县公开选聘高中教师28名公告",
@@ -547502,541 +548772,6 @@
       ],
       "title": "2026年保定安国市、定兴县公开选聘高中教师28名公告",
       "url": "http://m.baoding.huatu.com/2026/0811/1712938.html"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470595730961408": {
-      "checked_at": "2026-11-30T08:52:38",
-      "classification": "uncertain",
-      "content_hash": "e4a1100b2958df2443c9dcbe9cd2cd74a37f602f00a08424622b3b71292c9470",
-      "date": "2026-11-20",
-      "employment_terms": [],
-      "listing_context": "重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "体检",
-        "公开招聘",
-        "公示",
-        "报名",
-        "招聘工作人员",
-        "校园招聘",
-        "笔试",
-        "聘用制",
-        "面试"
-      ],
-      "regions": [
-        "雄安新区"
-      ],
-      "school_levels": [
-        "初中"
-      ],
-      "school_names": [],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [
-        "思想政治",
-        "政治",
-        "科学",
-        "计算机"
-      ],
-      "title": "重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470595730961408"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470655495861248": {
-      "checked_at": "2026-11-30T08:52:36",
-      "classification": "uncertain",
-      "content_hash": "2f9a5e4023a05a3580e170b314a1251cd6c58fc84adc38da17be0dfad6c3cedd",
-      "date": "2026-11-25",
-      "employment_terms": [],
-      "listing_context": "河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "体检",
-        "公开招聘",
-        "公示",
-        "员额制",
-        "报名",
-        "招聘工作人员",
-        "拟聘用",
-        "校园招聘",
-        "笔试",
-        "考察",
-        "聘用制",
-        "递补",
-        "面试"
-      ],
-      "regions": [
-        "雄安新区"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [
-        "心理",
-        "思想政治",
-        "政治",
-        "科学"
-      ],
-      "title": "河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470655495861248"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470662426426368": {
-      "checked_at": "2026-11-30T08:52:35",
-      "classification": "uncertain",
-      "content_hash": "fe70024c7e534d1ffad4ffbc454c974446fb9f63df5b07ffc1b0e3c42b377767",
-      "date": "2026-11-23",
-      "employment_terms": [],
-      "listing_context": "石家庄敬业中学招聘公告 即将截止 河北 · 教师 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "体检",
-        "公开招聘",
-        "报名",
-        "招聘工作人员",
-        "校园招聘",
-        "聘用制",
-        "面试"
-      ],
-      "regions": [
-        "雄安新区"
-      ],
-      "school_levels": [
-        "初中",
-        "高中"
-      ],
-      "school_names": [
-        "石家庄敬业中学",
-        "特色鲜明的全日制民办完全中学",
-        "大力推进学校",
-        "待遇高于同类学校"
-      ],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [
-        "化学",
-        "历史",
-        "地理",
-        "政治",
-        "数学",
-        "物理",
-        "生物",
-        "科学",
-        "英语",
-        "语文"
-      ],
-      "title": "石家庄敬业中学招聘公告 即将截止 河北 · 教师",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470662426426368"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470678144580608": {
-      "checked_at": "2026-11-30T08:52:34",
-      "classification": "uncertain",
-      "content_hash": "c1a42056ed501ebb2e58a6476e343cb03796fb318bd97b19988bc99510556b55",
-      "date": "2026-11-23",
-      "employment_terms": [
-        "劳务派遣"
-      ],
-      "listing_context": "天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "体检",
-        "公开招聘",
-        "公示",
-        "报名",
-        "招聘工作人员",
-        "校园招聘",
-        "考察",
-        "聘用制",
-        "面试"
-      ],
-      "regions": [
-        "雄安新区"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [
-        "心理",
-        "政治"
-      ],
-      "title": "天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470678144580608"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470683807414272": {
-      "checked_at": "2026-11-30T08:52:33",
-      "classification": "uncertain",
-      "content_hash": "e6ae972471e9d79499f62274f90fdad0ff6a77af5556b201f76b993b9f4b9a27",
-      "date": "2026-11-24",
-      "employment_terms": [],
-      "listing_context": "航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "体检",
-        "公开招聘",
-        "报名",
-        "招聘工作人员",
-        "校园招聘",
-        "聘用制"
-      ],
-      "regions": [
-        "雄安新区"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [],
-      "title": "航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470683807414272"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470700795656192": {
-      "checked_at": "2026-11-30T08:52:32",
-      "classification": "uncertain",
-      "content_hash": "7e1f837cd90d0ecb1d434a673d0d21e2c44ac4b046826240db655e62ec24d472",
-      "date": "2026-11-24",
-      "employment_terms": [
-        "购买服务"
-      ],
-      "listing_context": "雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "公开招聘",
-        "报名",
-        "招聘工作人员",
-        "校园招聘",
-        "考察",
-        "聘用制",
-        "面试"
-      ],
-      "regions": [
-        "雄安新区"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [],
-      "title": "雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470700795656192"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470700809548801": {
-      "checked_at": "2026-11-30T08:52:31",
-      "classification": "uncertain",
-      "content_hash": "11de4551909e9ebad2affb07a578ac5804dab735a8115658f70f3ab95613ac7d",
-      "date": "2026-11-24",
-      "employment_terms": [
-        "购买服务"
-      ],
-      "listing_context": "雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "公开招聘",
-        "报名",
-        "招聘工作人员",
-        "校园招聘",
-        "考察",
-        "聘用制",
-        "面试"
-      ],
-      "regions": [
-        "雄安新区"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [],
-      "title": "雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470700809548801"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470704627937280": {
-      "checked_at": "2026-11-30T08:52:30",
-      "classification": "uncertain",
-      "content_hash": "e5e836b3be342c27ba109ad8de03d5af75d306e9f54cbda723ec04e63ab36bf9",
-      "date": "2026-11-25",
-      "employment_terms": [
-        "购买服务"
-      ],
-      "listing_context": "石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "公开招聘",
-        "报名",
-        "招聘工作人员",
-        "校园招聘",
-        "聘用制"
-      ],
-      "regions": [
-        "雄安新区"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [
-        "政治",
-        "科学"
-      ],
-      "title": "石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470704627937280"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470745064700928": {
-      "checked_at": "2026-11-30T08:52:28",
-      "classification": "uncertain",
-      "content_hash": "1ded34527a5282877e9168a3ef5a5d3b989540e1e87f4857812172ea7745e3c4",
-      "date": "2026-11-27",
-      "employment_terms": [],
-      "listing_context": "雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "公开招聘",
-        "报名",
-        "招聘工作人员",
-        "校园招聘",
-        "聘用制"
-      ],
-      "regions": [
-        "雄安新区"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [],
-      "title": "雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470745064700928"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470768783750144": {
-      "checked_at": "2026-11-30T08:52:29",
-      "classification": "uncertain",
-      "content_hash": "69caaf8aaaff5aec809ac5648d7c3cd4bee2f18b27c1773a9a0da3a7a82f51ab",
-      "date": "2026-11-25",
-      "employment_terms": [
-        "劳务派遣"
-      ],
-      "listing_context": "张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "体检",
-        "公开招聘",
-        "公开选聘",
-        "报名",
-        "招聘工作人员",
-        "校园招聘",
-        "聘用制",
-        "面试"
-      ],
-      "regions": [
-        "雄安新区"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [],
-      "title": "张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470768783750144"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470810841871360": {
-      "checked_at": "2026-11-30T08:52:27",
-      "classification": "uncertain",
-      "content_hash": "a0498e5ae7acaaa6d7a0436f988267aeac5aa8bf1b75ba0021409e3310b4a293",
-      "date": "2026-12-07",
-      "employment_terms": [
-        "聘用制"
-      ],
-      "listing_context": "2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "体检",
-        "公开招聘",
-        "公示",
-        "办理聘用手续",
-        "报名",
-        "招聘工作人员",
-        "拟聘用",
-        "校园招聘",
-        "笔试",
-        "考察",
-        "聘用制",
-        "资格复审",
-        "递补",
-        "面试"
-      ],
-      "regions": [
-        "保定市"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [
-        "具有普通高等学校",
-        "现役军人或者在读的全日制普通高等学校"
-      ],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [
-        "心理",
-        "政治",
-        "计算机"
-      ],
-      "title": "2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470810841871360"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470811203892224": {
-      "checked_at": "2026-11-30T08:52:26",
-      "classification": "uncertain",
-      "content_hash": "fff6767d979b0f48831fb11fec5a75d252cdd9c40e62361e3f90bc6054c897e1",
-      "date": "2026-11-30",
-      "employment_terms": [],
-      "listing_context": "雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "体检",
-        "公开招聘",
-        "报名",
-        "招聘工作人员",
-        "校园招聘",
-        "聘用制",
-        "面试"
-      ],
-      "regions": [
-        "高新区",
-        "雄安新区"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [
-        "心理"
-      ],
-      "title": "雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470811203892224"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470814482527232": {
-      "checked_at": "2026-11-30T08:52:25",
-      "classification": "uncertain",
-      "content_hash": "dda5b1659bd981246a3624b4c82536cd556101178a0d92f47d77a5d67840cd47",
-      "date": "2026-11-30",
-      "employment_terms": [],
-      "listing_context": "中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "体检",
-        "公开招聘",
-        "报名",
-        "招聘工作人员",
-        "校园招聘",
-        "笔试",
-        "聘用制",
-        "资格复审",
-        "面试"
-      ],
-      "regions": [
-        "雄安新区"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [
-        "政治"
-      ],
-      "title": "中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470814482527232"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470816632108056": {
-      "checked_at": "2026-11-30T08:52:23",
-      "classification": "uncertain",
-      "content_hash": "3f03bce83802279c164a9cb266f7632c48aa49f708db595d9524ba7b940e7e45",
-      "date": "2026-11-30",
-      "employment_terms": [],
-      "listing_context": "河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "体检",
-        "公开招聘",
-        "公示",
-        "报名",
-        "招聘工作人员",
-        "校园招聘",
-        "笔试",
-        "聘用制",
-        "递补",
-        "面试"
-      ],
-      "regions": [
-        "高新区",
-        "雄安新区"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [
-        "心理",
-        "政治"
-      ],
-      "title": "河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470816632108056"
-    },
-    "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470817618294784": {
-      "checked_at": "2026-11-30T08:52:22",
-      "classification": "uncertain",
-      "content_hash": "399204ae7f5c45e2f5a5bc5b7a6ec84c6c0d795069753e89756044ca8a78421d",
-      "date": "2026-11-30",
-      "employment_terms": [],
-      "listing_context": "中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企 河北要素交易集团有限公司所属子企业公开招聘公告 正在报名 河北 · 国企 中国雄安集团2027年度校园招聘正式启动 正在报名 河北 · 国企 雄安高新区建设发展有限公司（雄安航天卫星超级工厂有限公司、雄安高新商业发展有限公司）公开招聘公告 正在报名 河北 · 国企 2026年度保定市法院系统聘用制书记员招聘公告 即将报名 河北 · 事业单位 雄安传媒有限公司2027年度校园招聘 正在报名 河北 · 国企 张家口兴垣城市更新建筑工程有限公司招聘简章 正在报名 河北 · 国企 石家庄某三甲专科医院招聘外包导医岗 正在报名 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司技术服务岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 雄安人才服务有限公司绿建岗位招聘公告 即将截止 河北 · 派遣/临时/购买服务等 航天中心医院承德分院（承德市第六医院）招聘公告 正在报名 河北 · 事业单位 天津河东天铁医院（涉县院区）招聘专业技术人员公告 即将截止 河北 · 医疗 石家庄敬业中学招聘公告 即将截止 河北 · 教师 河北省总医院公开招聘工作人员公告(2026年11月) 正在报名 河北 · 事业单位 重庆成飞新材料股份公司河北沧州分公司招聘公告 正在报名 河北 · 国企",
-      "matched_terms": [
-        "人才引进",
-        "体检",
-        "公开招聘",
-        "报名",
-        "招聘工作人员",
-        "校园招聘",
-        "聘用制",
-        "面试"
-      ],
-      "regions": [
-        "高新区",
-        "雄安新区"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "粉笔－河北招考",
-      "source_type": "aggregator",
-      "source_url": "https://fenbi.com/page/fenxiaozhaokao/16",
-      "subjects": [
-        "化学",
-        "科学",
-        "英语"
-      ],
-      "title": "中建安装集团有限公司2027届校园招聘 正在报名 江苏 · 国企",
-      "url": "https://fenbi.com/page/fenxiaozhaokaodetail/16/0/470817618294784"
     },
     "https://jyj.baoding.gov.cn/content-159-4882.html": {
       "checked_at": "2026-07-18T08:19:46",
@@ -548162,10 +548897,11 @@
       "url": "https://jyj.baoding.gov.cn/content-159-4922.html"
     },
     "https://m.bd.bendibao.com/job/36433.shtm": {
-      "checked_at": "2026-11-30T08:52:19",
+      "checked_at": "2026-12-01T02:55:47",
       "classification": "likely",
-      "content_hash": "941ca04989d0ee0e4cd7289899e450cbcd96ea6cfab3fb8880eed9070b0addd4",
+      "content_hash": "c544f4aae97943ea8e42271480cf26180a6f385b73967bb014d23c93a4c3b7f1",
       "date": "2026-06-10",
+      "detail_error": "404 Client Error: Not Found for url: https://m.bd.bendibao.com/challenge?return=%2Fjob%2F36433.shtm&reason=rate",
       "employment_terms": [],
       "listing_context": "2026保定14家市直教育事业单位选聘教师公告 2026-06-10 17:33 2026保定14家市直教育事业单位选聘教师公告 2026-06-10 17:33",
       "matched_terms": [
@@ -548188,10 +548924,11 @@
       "url": "https://m.bd.bendibao.com/job/36433.shtm"
     },
     "https://m.bd.bendibao.com/job/36471.shtm": {
-      "checked_at": "2026-11-30T08:52:18",
+      "checked_at": "2026-12-01T02:55:46",
       "classification": "needs_review",
-      "content_hash": "941ca04989d0ee0e4cd7289899e450cbcd96ea6cfab3fb8880eed9070b0addd4",
+      "content_hash": "fe09925ae9095ad076ac2231735d01873debc25a095625e707ec1b7239e746c7",
       "date": "2026-06-16",
+      "detail_error": "404 Client Error: Not Found for url: https://m.bd.bendibao.com/challenge?return=%2Fjob%2F36471.shtm&reason=rate",
       "employment_terms": [],
       "listing_context": "2026保定事业单位统一招聘教师类岗位工作人员面试公告 2026-06-16 16:42 2026保定事业单位统一招聘教师类岗位工作人员面试公告 2026-06-16 16:42",
       "matched_terms": [
@@ -548214,7 +548951,7 @@
       "url": "https://m.bd.bendibao.com/job/36471.shtm"
     },
     "https://m.bd.bendibao.com/job/36472.shtm": {
-      "checked_at": "2026-11-30T08:52:17",
+      "checked_at": "2026-12-01T02:55:46",
       "classification": "likely",
       "content_hash": "2a7d288063d75f9368d5f12a6ddc5acd14340019d8e42e1c643a171b0f62783e",
       "date": "2026-06-16",
@@ -548272,7 +549009,7 @@
       "url": "https://m.bd.bendibao.com/job/36472.shtm"
     },
     "https://m.bd.bendibao.com/job/36488.shtm": {
-      "checked_at": "2026-11-30T08:52:16",
+      "checked_at": "2026-12-01T02:55:45",
       "classification": "likely",
       "content_hash": "e1a3fa2ffd4eb5fde2566c2e411fd2322962688cbe06644b424db7e49e4f4f1a",
       "date": "2026-06-18",
@@ -548324,7 +549061,7 @@
     },
     "https://rsj.baoding.gov.cn/sydwzp?noticeId=96#/examinee/mobileHostPage/home": {
       "api_hash": "2e78e581aa7c6e3faf1627c2d6b7c421082ec77f1ffff1deb3017343d7d99ef9",
-      "checked_at": "2026-11-30T08:50:52",
+      "checked_at": "2026-12-01T02:53:51",
       "classification": "needs_review",
       "content_hash": "2e78e581aa7c6e3faf1627c2d6b7c421082ec77f1ffff1deb3017343d7d99ef9",
       "date": "2026-09-24",
@@ -548879,9 +549616,9 @@
       "url": "https://www.163hebei.com/article/5987.html"
     },
     "https://www.gaoxiaojob.com/announcement/detail/164229.html": {
-      "checked_at": "2026-11-28T20:29:35",
+      "checked_at": "2026-12-01T02:55:51",
       "classification": "likely",
-      "content_hash": "e0ad37345e6e67dd88182d17d013030263bcda560056a6b0245ab660dfcd791b",
+      "content_hash": "f6823d656976aff08b517982855bebc44e5771e25e39166a88f09043f11e8985",
       "date": "2023-11-23",
       "employment_terms": [],
       "listing_context": "已下线 河北省保定市市直普通高中2023年11月公开选聘63名教师公告 共2个职位 招若干人 2023-11-23发布 保定 已下线 河北省保定市市直普通高中2023年11月公开选聘63名教师公告 共2个职位 招若干人 2023-11-23发布 保定",
@@ -548897,7 +549634,6 @@
         "招聘工作人员",
         "招聘教师",
         "拟聘用",
-        "校园招聘",
         "考察",
         "选聘教师",
         "递补",
@@ -548911,7 +549647,6 @@
       ],
       "school_names": [],
       "source": "高校人才网－保定市教育局专区",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [],
@@ -548919,9 +549654,9 @@
       "url": "https://www.gaoxiaojob.com/announcement/detail/164229.html"
     },
     "https://www.gaoxiaojob.com/announcement/detail/406939.html": {
-      "checked_at": "2026-11-28T20:29:34",
+      "checked_at": "2026-12-01T02:55:50",
       "classification": "likely",
-      "content_hash": "b248c4a7e38fd871794aa741f9b880ee6f02e700de9fb7d997efc16c86213332",
+      "content_hash": "f1eded1313b4d154bdb033db5057b4ab8e9533f6d043174cd84da61da498da30",
       "date": "2026-06-09",
       "employment_terms": [],
       "listing_context": "已下线 河北省保定市教育局14家市直教育事业单位2026年选聘教师公告 共6个职位 招若干人 06-09发布 保定 已下线 河北省保定市教育局14家市直教育事业单位2026年选聘教师公告 共6个职位 招若干人 06-09发布 保定",
@@ -548953,7 +549688,6 @@
       ],
       "school_names": [],
       "source": "高校人才网－保定市教育局专区",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [],
@@ -548961,9 +549695,9 @@
       "url": "https://www.gaoxiaojob.com/announcement/detail/406939.html"
     },
     "https://www.gaoxiaojob.com/announcement/detail/422778.html": {
-      "checked_at": "2026-11-28T20:29:33",
+      "checked_at": "2026-12-01T02:55:49",
       "classification": "likely",
-      "content_hash": "8005939db27b9bf579d2cfccc429c98356fada32d28420c7905d803396b6a8e1",
+      "content_hash": "d5434c25318b1f3297b6aad53d9207179b71e167189e0ddf677972143560dddc",
       "date": "2026-08-12",
       "employment_terms": [],
       "listing_context": "河北省安国市、定兴县2026年8月公开选聘28名高中教师公告 已下线 高中英语教师-定兴县第三中学 08-12发布 本科 招2人 面议 河北-保定 河北省安国市、定兴县2026年8月公开选聘28名高中教师公告",
@@ -548981,7 +549715,6 @@
         "招聘工作人员",
         "招聘教师",
         "拟聘用",
-        "校园招聘",
         "考察",
         "资格复审",
         "递补",
@@ -548996,7 +549729,6 @@
       ],
       "school_names": [],
       "source": "高校人才网－保定市教育局专区",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [],
@@ -549004,7 +549736,7 @@
       "url": "https://www.gaoxiaojob.com/announcement/detail/422778.html"
     },
     "https://www.gaoxiaojob.com/job/detail/2298235.html": {
-      "checked_at": "2026-11-28T20:29:40",
+      "checked_at": "2026-12-01T02:55:56",
       "classification": "needs_review",
       "content_hash": "0d81514b6f956fb9bc7738c11b9a1536aa02c617b1c61a5ec57a05a82629d797",
       "date": "2026-08-12",
@@ -549025,7 +549757,6 @@
         "定兴县第三中学"
       ],
       "source": "高校人才网－保定市教育局专区",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -549035,7 +549766,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298235.html"
     },
     "https://www.gaoxiaojob.com/job/detail/2298236.html": {
-      "checked_at": "2026-11-28T20:29:39",
+      "checked_at": "2026-12-01T02:55:55",
       "classification": "needs_review",
       "content_hash": "26f0e2b2207dac78ad7e3300277f4147cae05037e369e0f93da39cff1a2a3a17",
       "date": "2026-08-12",
@@ -549056,7 +549787,6 @@
         "定兴县第三中学"
       ],
       "source": "高校人才网－保定市教育局专区",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -549066,7 +549796,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298236.html"
     },
     "https://www.gaoxiaojob.com/job/detail/2298237.html": {
-      "checked_at": "2026-11-28T20:29:38",
+      "checked_at": "2026-12-01T02:55:55",
       "classification": "needs_review",
       "content_hash": "b801260d5de0cb92c8c7c7c9c2dab960064a0bd45367b4945be83062dd6cc29f",
       "date": "2026-08-12",
@@ -549087,7 +549817,6 @@
         "定兴县第三中学"
       ],
       "source": "高校人才网－保定市教育局专区",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -549097,7 +549826,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298237.html"
     },
     "https://www.gaoxiaojob.com/job/detail/2298238.html": {
-      "checked_at": "2026-11-28T20:29:37",
+      "checked_at": "2026-12-01T02:55:54",
       "classification": "needs_review",
       "content_hash": "101001d4aec282c2f19c4e7a3dda72fa9f30f189c2fa7357b4cf3bd626804f0e",
       "date": "2026-08-12",
@@ -549118,7 +549847,6 @@
         "定兴县第三中学"
       ],
       "source": "高校人才网－保定市教育局专区",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -549128,7 +549856,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298238.html"
     },
     "https://www.gaoxiaojob.com/job/detail/2298239.html": {
-      "checked_at": "2026-11-28T20:29:37",
+      "checked_at": "2026-12-01T02:55:53",
       "classification": "needs_review",
       "content_hash": "015cb33381b1021993d676b86c22963d7ccc2af3ab16e08ddc922389083486cf",
       "date": "2026-08-12",
@@ -549149,7 +549877,6 @@
         "定兴县北河中学"
       ],
       "source": "高校人才网－保定市教育局专区",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -549159,7 +549886,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298239.html"
     },
     "https://www.gaoxiaojob.com/job/detail/2298240.html": {
-      "checked_at": "2026-11-28T20:29:36",
+      "checked_at": "2026-12-01T02:55:53",
       "classification": "needs_review",
       "content_hash": "7faf35fe90dc82131b4698de0eedf72bbc14275a271427b42a8f76ed41d3ce9c",
       "date": "2026-08-12",
@@ -549180,7 +549907,6 @@
         "定兴县北河中学"
       ],
       "source": "高校人才网－保定市教育局专区",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -549190,7 +549916,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298240.html"
     },
     "https://www.gaoxiaojob.com/job/detail/2298241.html": {
-      "checked_at": "2026-11-28T20:29:35",
+      "checked_at": "2026-12-01T02:55:52",
       "classification": "needs_review",
       "content_hash": "5d87bf3a48f056b17763d1ac9856b25da7113e88aadeb9082e25bb7a518cdb3e",
       "date": "2026-08-12",
@@ -549211,7 +549937,6 @@
         "定兴县北河中学"
       ],
       "source": "高校人才网－保定市教育局专区",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -549221,5 +549946,5 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298241.html"
     }
   },
-  "last_run": "2026-11-30T08:52:56"
+  "last_run": "2026-12-01T02:56:15"
 }
