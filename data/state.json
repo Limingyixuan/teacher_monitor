@@ -21,12 +21,16 @@
       "source": "河北人社网"
     },
     {
-      "error": "HTTPSConnectionPool(host='www.hebpta.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hebpta.com.cn', port=443) at 0x7b609709ccd0>, 'Connection to www.hebpta.com.cn timed out. (connect timeout=25)'))",
+      "error": "HTTPSConnectionPool(host='www.hebpta.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hebpta.com.cn', port=443) at 0x760f72af8650>, 'Connection to www.hebpta.com.cn timed out. (connect timeout=25)'))",
       "source": "河北省人事考试网"
     },
     {
       "error": "HTTPSConnectionPool(host='job.mohrss.gov.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='job.mohrss.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "source": "中国公共招聘网"
+    },
+    {
+      "error": "502 Server Error: Bad Gateway for url: https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
+      "source": "保定本地宝－事业单位招聘"
     },
     {
       "error": "405 Client Error: Not Allowed for url: https://m.baoding.huatu.com/",
@@ -513067,6 +513071,46 @@
       "title": "已下线 河北省保定市市直普通高中2023年11月公开选聘63名教师公告 共2个职位 招若干人 2023-11-23发布 保定",
       "url": "https://www.gaoxiaojob.com/announcement/detail/164229.html"
     },
+    "https://www.gaoxiaojob.com/announcement/detail/164229.html|5db8aa742444de34ce6f7b4f279cd48fbc45b051c9aa70600e6bf1ef144d53ce": {
+      "archived_at": "2026-12-11T15:36:06",
+      "checked_at": "2026-12-10T23:20:52",
+      "classification": "likely",
+      "content_hash": "5db8aa742444de34ce6f7b4f279cd48fbc45b051c9aa70600e6bf1ef144d53ce",
+      "date": "2023-11-23",
+      "employment_terms": [],
+      "listing_context": "已下线 河北省保定市市直普通高中2023年11月公开选聘63名教师公告 共2个职位 招若干人 2023-11-23发布 保定 已下线 河北省保定市市直普通高中2023年11月公开选聘63名教师公告 共2个职位 招若干人 2023-11-23发布 保定",
+      "matched_terms": [
+        "专项招聘",
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "报名",
+        "招聘工作人员",
+        "拟聘用",
+        "校园招聘",
+        "考察",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "市直"
+      ],
+      "school_levels": [
+        "高中"
+      ],
+      "school_names": [],
+      "source": "高校人才网－保定市教育局专区",
+      "source_type": "aggregator",
+      "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
+      "subjects": [],
+      "title": "已下线 河北省保定市市直普通高中2023年11月公开选聘63名教师公告 共2个职位 招若干人 2023-11-23发布 保定",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/164229.html"
+    },
     "https://www.gaoxiaojob.com/announcement/detail/164229.html|5ddc4dd1daa14b60966ac9cac3f554ad036165769b172b6a03c8c376c0c3256a": {
       "archived_at": "2026-09-29T06:02:22",
       "checked_at": "2026-09-28T23:27:48",
@@ -529037,6 +529081,47 @@
       "title": "河北省保定市教育局14家市直教育事业单位2026年选聘教师公告",
       "url": "https://www.gaoxiaojob.com/announcement/detail/406939.html"
     },
+    "https://www.gaoxiaojob.com/announcement/detail/406939.html|77a161d0f1eb5ec7a5b8366ba46a7038da7f7b99c1038e10001504c49844562e": {
+      "archived_at": "2026-12-11T15:36:06",
+      "checked_at": "2026-12-10T23:20:51",
+      "classification": "likely",
+      "content_hash": "77a161d0f1eb5ec7a5b8366ba46a7038da7f7b99c1038e10001504c49844562e",
+      "date": "2026-06-09",
+      "employment_terms": [],
+      "listing_context": "已下线 河北省保定市教育局14家市直教育事业单位2026年选聘教师公告 共6个职位 招若干人 06-09发布 保定 已下线 河北省保定市教育局14家市直教育事业单位2026年选聘教师公告 共6个职位 招若干人 06-09发布 保定",
+      "matched_terms": [
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘工作人员",
+        "拟聘用",
+        "教育事业单位",
+        "考察",
+        "资格复审",
+        "选聘教师",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "市直"
+      ],
+      "school_levels": [
+        "学段待核实"
+      ],
+      "school_names": [],
+      "source": "高校人才网－保定市教育局专区",
+      "source_type": "aggregator",
+      "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
+      "subjects": [],
+      "title": "已下线 河北省保定市教育局14家市直教育事业单位2026年选聘教师公告 共6个职位 招若干人 06-09发布 保定",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/406939.html"
+    },
     "https://www.gaoxiaojob.com/announcement/detail/406939.html|7a5f467f0e0cacdd89a1518467a893394eb4da257baecc55a632ae695194510b": {
       "archived_at": "2026-09-21T22:10:41",
       "checked_at": "2026-09-21T13:11:53",
@@ -539257,6 +539342,49 @@
         "招聘工作人员",
         "招聘教师",
         "拟聘用",
+        "考察",
+        "资格复审",
+        "递补",
+        "面试"
+      ],
+      "regions": [
+        "定兴县",
+        "安国市"
+      ],
+      "school_levels": [
+        "高中"
+      ],
+      "school_names": [],
+      "source": "高校人才网－保定市教育局专区",
+      "source_type": "aggregator",
+      "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
+      "subjects": [],
+      "title": "河北省安国市、定兴县2026年8月公开选聘28名高中教师公告",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/422778.html"
+    },
+    "https://www.gaoxiaojob.com/announcement/detail/422778.html|239d22790d752bc87db5e559149c1abd0e962b6c82871d0cdb2a84abafdcb366": {
+      "archived_at": "2026-12-11T15:36:06",
+      "checked_at": "2026-12-10T23:20:49",
+      "classification": "likely",
+      "content_hash": "239d22790d752bc87db5e559149c1abd0e962b6c82871d0cdb2a84abafdcb366",
+      "date": "2026-08-12",
+      "employment_terms": [],
+      "listing_context": "河北省安国市、定兴县2026年8月公开选聘28名高中教师公告 已下线 高中英语教师-定兴县第三中学 08-12发布 本科 招2人 面议 河北-保定 河北省安国市、定兴县2026年8月公开选聘28名高中教师公告",
+      "matched_terms": [
+        "专项招聘",
+        "事业单位人事管理条例",
+        "事业单位公开招聘",
+        "事业单位工作人员",
+        "事业单位招聘",
+        "体检",
+        "公开招聘",
+        "公开选聘",
+        "公示",
+        "办理聘用手续",
+        "报名",
+        "招聘工作人员",
+        "拟聘用",
+        "校园招聘",
         "考察",
         "资格复审",
         "递补",
@@ -559710,6 +559838,7 @@
       ],
       "school_names": [],
       "source": "保定本地宝－事业单位招聘",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [],
@@ -559737,6 +559866,7 @@
       ],
       "school_names": [],
       "source": "保定本地宝－事业单位招聘",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [],
@@ -559764,6 +559894,7 @@
       ],
       "school_names": [],
       "source": "保定本地宝－事业单位招聘",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [],
@@ -559809,6 +559940,7 @@
         "河北祖冲之中学"
       ],
       "source": "保定本地宝－事业单位招聘",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [
@@ -559858,6 +559990,7 @@
         "报考考生均须取得高级中学"
       ],
       "source": "保定本地宝－事业单位招聘",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [
@@ -559869,7 +560002,7 @@
     },
     "https://rsj.baoding.gov.cn/sydwzp?noticeId=96#/examinee/mobileHostPage/home": {
       "api_hash": "2e78e581aa7c6e3faf1627c2d6b7c421082ec77f1ffff1deb3017343d7d99ef9",
-      "checked_at": "2026-12-10T23:18:48",
+      "checked_at": "2026-12-11T15:33:52",
       "classification": "needs_review",
       "content_hash": "2e78e581aa7c6e3faf1627c2d6b7c421082ec77f1ffff1deb3017343d7d99ef9",
       "date": "2026-09-24",
@@ -559898,7 +560031,7 @@
     },
     "https://rsj.baoding.gov.cn/sydwzp?noticeId=99#/examinee/mobileHostPage/home": {
       "api_hash": "36534a8712529d2851cb6bc95eaa5c33504f4e6f74e6d0b19aa0a4667e3b1078",
-      "checked_at": "2026-12-10T23:18:48",
+      "checked_at": "2026-12-11T15:33:52",
       "classification": "needs_review",
       "content_hash": "36534a8712529d2851cb6bc95eaa5c33504f4e6f74e6d0b19aa0a4667e3b1078",
       "date": "2026-12-10",
@@ -560450,14 +560583,13 @@
       "url": "https://www.163hebei.com/article/5987.html"
     },
     "https://www.gaoxiaojob.com/announcement/detail/164229.html": {
-      "checked_at": "2026-12-10T23:20:52",
+      "checked_at": "2026-12-11T15:35:56",
       "classification": "likely",
-      "content_hash": "5db8aa742444de34ce6f7b4f279cd48fbc45b051c9aa70600e6bf1ef144d53ce",
+      "content_hash": "16c77f88762cb08d9907e8dc29e93569b1a65c2502513b92846fe3ccb8987f06",
       "date": "2023-11-23",
       "employment_terms": [],
       "listing_context": "已下线 河北省保定市市直普通高中2023年11月公开选聘63名教师公告 共2个职位 招若干人 2023-11-23发布 保定 已下线 河北省保定市市直普通高中2023年11月公开选聘63名教师公告 共2个职位 招若干人 2023-11-23发布 保定",
       "matched_terms": [
-        "专项招聘",
         "事业单位人事管理条例",
         "事业单位公开招聘",
         "事业单位工作人员",
@@ -560468,7 +560600,6 @@
         "报名",
         "招聘工作人员",
         "拟聘用",
-        "校园招聘",
         "考察",
         "选聘教师",
         "递补",
@@ -560489,9 +560620,9 @@
       "url": "https://www.gaoxiaojob.com/announcement/detail/164229.html"
     },
     "https://www.gaoxiaojob.com/announcement/detail/406939.html": {
-      "checked_at": "2026-12-10T23:20:51",
+      "checked_at": "2026-12-11T15:35:55",
       "classification": "likely",
-      "content_hash": "77a161d0f1eb5ec7a5b8366ba46a7038da7f7b99c1038e10001504c49844562e",
+      "content_hash": "74a2a3d05fa52041866e54f58ef7e9d0b17b6a057d17620c367149f6344d8138",
       "date": "2026-06-09",
       "employment_terms": [],
       "listing_context": "已下线 河北省保定市教育局14家市直教育事业单位2026年选聘教师公告 共6个职位 招若干人 06-09发布 保定 已下线 河北省保定市教育局14家市直教育事业单位2026年选聘教师公告 共6个职位 招若干人 06-09发布 保定",
@@ -560529,14 +560660,13 @@
       "url": "https://www.gaoxiaojob.com/announcement/detail/406939.html"
     },
     "https://www.gaoxiaojob.com/announcement/detail/422778.html": {
-      "checked_at": "2026-12-10T23:20:49",
+      "checked_at": "2026-12-11T15:35:54",
       "classification": "likely",
-      "content_hash": "239d22790d752bc87db5e559149c1abd0e962b6c82871d0cdb2a84abafdcb366",
+      "content_hash": "7aad8a53515977b60ca163d353e7f987526c64e69cd5508632c3c4d3f467b735",
       "date": "2026-08-12",
       "employment_terms": [],
       "listing_context": "河北省安国市、定兴县2026年8月公开选聘28名高中教师公告 已下线 高中英语教师-定兴县第三中学 08-12发布 本科 招2人 面议 河北-保定 河北省安国市、定兴县2026年8月公开选聘28名高中教师公告",
       "matched_terms": [
-        "专项招聘",
         "事业单位人事管理条例",
         "事业单位公开招聘",
         "事业单位工作人员",
@@ -560549,7 +560679,6 @@
         "报名",
         "招聘工作人员",
         "拟聘用",
-        "校园招聘",
         "考察",
         "资格复审",
         "递补",
@@ -560571,7 +560700,7 @@
       "url": "https://www.gaoxiaojob.com/announcement/detail/422778.html"
     },
     "https://www.gaoxiaojob.com/job/detail/2298235.html": {
-      "checked_at": "2026-12-10T23:21:05",
+      "checked_at": "2026-12-11T15:36:01",
       "classification": "needs_review",
       "content_hash": "0d81514b6f956fb9bc7738c11b9a1536aa02c617b1c61a5ec57a05a82629d797",
       "date": "2026-08-12",
@@ -560601,7 +560730,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298235.html"
     },
     "https://www.gaoxiaojob.com/job/detail/2298236.html": {
-      "checked_at": "2026-12-10T23:21:02",
+      "checked_at": "2026-12-11T15:36:00",
       "classification": "needs_review",
       "content_hash": "26f0e2b2207dac78ad7e3300277f4147cae05037e369e0f93da39cff1a2a3a17",
       "date": "2026-08-12",
@@ -560631,7 +560760,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298236.html"
     },
     "https://www.gaoxiaojob.com/job/detail/2298237.html": {
-      "checked_at": "2026-12-10T23:21:00",
+      "checked_at": "2026-12-11T15:36:00",
       "classification": "needs_review",
       "content_hash": "b801260d5de0cb92c8c7c7c9c2dab960064a0bd45367b4945be83062dd6cc29f",
       "date": "2026-08-12",
@@ -560661,7 +560790,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298237.html"
     },
     "https://www.gaoxiaojob.com/job/detail/2298238.html": {
-      "checked_at": "2026-12-10T23:20:58",
+      "checked_at": "2026-12-11T15:35:59",
       "classification": "needs_review",
       "content_hash": "101001d4aec282c2f19c4e7a3dda72fa9f30f189c2fa7357b4cf3bd626804f0e",
       "date": "2026-08-12",
@@ -560691,7 +560820,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298238.html"
     },
     "https://www.gaoxiaojob.com/job/detail/2298239.html": {
-      "checked_at": "2026-12-10T23:20:56",
+      "checked_at": "2026-12-11T15:35:58",
       "classification": "needs_review",
       "content_hash": "015cb33381b1021993d676b86c22963d7ccc2af3ab16e08ddc922389083486cf",
       "date": "2026-08-12",
@@ -560721,7 +560850,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298239.html"
     },
     "https://www.gaoxiaojob.com/job/detail/2298240.html": {
-      "checked_at": "2026-12-10T23:20:55",
+      "checked_at": "2026-12-11T15:35:57",
       "classification": "needs_review",
       "content_hash": "7faf35fe90dc82131b4698de0eedf72bbc14275a271427b42a8f76ed41d3ce9c",
       "date": "2026-08-12",
@@ -560751,7 +560880,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298240.html"
     },
     "https://www.gaoxiaojob.com/job/detail/2298241.html": {
-      "checked_at": "2026-12-10T23:20:53",
+      "checked_at": "2026-12-11T15:35:57",
       "classification": "needs_review",
       "content_hash": "5d87bf3a48f056b17763d1ac9856b25da7113e88aadeb9082e25bb7a518cdb3e",
       "date": "2026-08-12",
@@ -560781,7 +560910,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298241.html"
     },
     "https://www.gaoyang.gov.cn/info_show.asp?infoid=12051": {
-      "checked_at": "2026-12-10T23:19:32",
+      "checked_at": "2026-12-11T15:34:33",
       "classification": "likely",
       "content_hash": "b81bcb1448fb21c8b62cdb093d5c292730cb36d52a7374f0f38f49b21f567f3f",
       "date": "2026-12-03",
@@ -560818,5 +560947,5 @@
       "url": "https://www.gaoyang.gov.cn/info_show.asp?infoid=12051"
     }
   },
-  "last_run": "2026-12-10T23:21:12"
+  "last_run": "2026-12-11T15:36:08"
 }
