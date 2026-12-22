@@ -17,12 +17,16 @@
       "source": "河北人社网"
     },
     {
-      "error": "HTTPSConnectionPool(host='www.hebpta.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hebpta.com.cn', port=443) at 0x7ff23475c910>, 'Connection to www.hebpta.com.cn timed out. (connect timeout=25)'))",
+      "error": "HTTPSConnectionPool(host='www.hebpta.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hebpta.com.cn', port=443) at 0x7f043f961150>, 'Connection to www.hebpta.com.cn timed out. (connect timeout=25)'))",
       "source": "河北省人事考试网"
     },
     {
       "error": "HTTPSConnectionPool(host='job.mohrss.gov.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='job.mohrss.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "source": "中国公共招聘网"
+    },
+    {
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "source": "高校人才网－保定市教育局专区"
     },
     {
       "error": "405 Client Error: Not Allowed for url: https://m.baoding.huatu.com/",
@@ -510699,8 +510703,8 @@
       "url": "https://m.bd.bendibao.com/job/36433.shtm"
     },
     "https://m.bd.bendibao.com/job/36433.shtm|c544f4aae97943ea8e42271480cf26180a6f385b73967bb014d23c93a4c3b7f1": {
-      "archived_at": "2026-11-29T20:49:03",
-      "checked_at": "2026-11-29T07:51:46",
+      "archived_at": "2026-12-22T14:30:24",
+      "checked_at": "2026-12-22T00:58:41",
       "classification": "likely",
       "content_hash": "c544f4aae97943ea8e42271480cf26180a6f385b73967bb014d23c93a4c3b7f1",
       "date": "2026-06-10",
@@ -511075,8 +511079,8 @@
       "url": "https://m.bd.bendibao.com/job/36471.shtm"
     },
     "https://m.bd.bendibao.com/job/36471.shtm|fe09925ae9095ad076ac2231735d01873debc25a095625e707ec1b7239e746c7": {
-      "archived_at": "2026-11-29T20:49:03",
-      "checked_at": "2026-11-29T07:51:46",
+      "archived_at": "2026-12-22T14:30:24",
+      "checked_at": "2026-12-22T00:58:40",
       "classification": "needs_review",
       "content_hash": "fe09925ae9095ad076ac2231735d01873debc25a095625e707ec1b7239e746c7",
       "date": "2026-06-16",
@@ -512185,12 +512189,12 @@
       "url": "https://m.bd.bendibao.com/job/36472.shtm"
     },
     "https://m.bd.bendibao.com/job/36472.shtm|8d8ffab455a9253dc53d26f1829abf1c723902422b0de64b6bc274d9e9f44f7e": {
-      "archived_at": "2026-10-20T11:59:18",
-      "checked_at": "2026-10-19T22:35:04",
+      "archived_at": "2026-12-22T14:30:24",
+      "checked_at": "2026-12-22T00:58:40",
       "classification": "needs_review",
       "content_hash": "8d8ffab455a9253dc53d26f1829abf1c723902422b0de64b6bc274d9e9f44f7e",
       "date": "2026-06-16",
-      "detail_error": "502 Server Error: Bad Gateway for url: https://m.bd.bendibao.com/job/36472.shtm",
+      "detail_error": "404 Client Error: Not Found for url: https://m.bd.bendibao.com/challenge?return=%2Fjob%2F36472.shtm&reason=rate",
       "employment_terms": [],
       "listing_context": "2026保定事业单位统一招聘教师类面试参考教材目录 2026-06-16 16:49 2026保定事业单位统一招聘教师类面试参考教材目录 2026-06-16 16:49",
       "matched_terms": [
@@ -512206,7 +512210,6 @@
       ],
       "school_names": [],
       "source": "保定本地宝－事业单位招聘",
-      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
       "subjects": [],
@@ -514784,8 +514787,8 @@
       "url": "https://m.bd.bendibao.com/job/36488.shtm"
     },
     "https://m.bd.bendibao.com/job/36488.shtm|f5a4e88be0b2ee9290f8520f4ff5dd201570e37b7e45e997d8f020ef96b05730": {
-      "archived_at": "2026-12-21T15:59:51",
-      "checked_at": "2026-12-21T06:03:11",
+      "archived_at": "2026-12-22T14:30:24",
+      "checked_at": "2026-12-22T00:58:39",
       "classification": "likely",
       "content_hash": "f5a4e88be0b2ee9290f8520f4ff5dd201570e37b7e45e997d8f020ef96b05730",
       "date": "2026-06-18",
@@ -515041,8 +515044,8 @@
       "url": "https://m.bd.bendibao.com/job/36891.shtm"
     },
     "https://m.bd.bendibao.com/job/36891.shtm|3e26edfd392c3ef3da3e17ecf3bd10a96e077b8fc1672780747952b4672c566b": {
-      "archived_at": "2026-12-19T12:41:24",
-      "checked_at": "2026-12-19T05:37:32",
+      "archived_at": "2026-12-22T14:30:24",
+      "checked_at": "2026-12-22T00:58:34",
       "classification": "likely",
       "content_hash": "3e26edfd392c3ef3da3e17ecf3bd10a96e077b8fc1672780747952b4672c566b",
       "date": "2026-12-04",
@@ -573064,188 +573067,9 @@
       "title": "关于保定市2026年中小学教辅材料选用结果的公示",
       "url": "https://jyj.baoding.gov.cn/content-159-4922.html"
     },
-    "https://m.bd.bendibao.com/job/36433.shtm": {
-      "checked_at": "2026-12-22T00:58:41",
-      "classification": "likely",
-      "content_hash": "c544f4aae97943ea8e42271480cf26180a6f385b73967bb014d23c93a4c3b7f1",
-      "date": "2026-06-10",
-      "detail_error": "404 Client Error: Not Found for url: https://m.bd.bendibao.com/challenge?return=%2Fjob%2F36433.shtm&reason=rate",
-      "employment_terms": [],
-      "listing_context": "2026保定14家市直教育事业单位选聘教师公告 2026-06-10 17:33 2026保定14家市直教育事业单位选聘教师公告 2026-06-10 17:33",
-      "matched_terms": [
-        "事业单位招聘",
-        "教育事业单位",
-        "选聘教师"
-      ],
-      "regions": [
-        "市直"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "保定本地宝－事业单位招聘",
-      "source_type": "aggregator",
-      "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
-      "subjects": [],
-      "title": "2026保定14家市直教育事业单位选聘教师公告 2026-06-10 17:33",
-      "url": "https://m.bd.bendibao.com/job/36433.shtm"
-    },
-    "https://m.bd.bendibao.com/job/36471.shtm": {
-      "checked_at": "2026-12-22T00:58:40",
-      "classification": "needs_review",
-      "content_hash": "fe09925ae9095ad076ac2231735d01873debc25a095625e707ec1b7239e746c7",
-      "date": "2026-06-16",
-      "detail_error": "404 Client Error: Not Found for url: https://m.bd.bendibao.com/challenge?return=%2Fjob%2F36471.shtm&reason=rate",
-      "employment_terms": [],
-      "listing_context": "2026保定事业单位统一招聘教师类岗位工作人员面试公告 2026-06-16 16:42 2026保定事业单位统一招聘教师类岗位工作人员面试公告 2026-06-16 16:42",
-      "matched_terms": [
-        "事业单位招聘",
-        "招聘教师",
-        "面试"
-      ],
-      "regions": [
-        "保定市"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "保定本地宝－事业单位招聘",
-      "source_type": "aggregator",
-      "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
-      "subjects": [],
-      "title": "2026保定事业单位统一招聘教师类岗位工作人员面试公告 2026-06-16 16:42",
-      "url": "https://m.bd.bendibao.com/job/36471.shtm"
-    },
-    "https://m.bd.bendibao.com/job/36472.shtm": {
-      "checked_at": "2026-12-22T00:58:40",
-      "classification": "needs_review",
-      "content_hash": "8d8ffab455a9253dc53d26f1829abf1c723902422b0de64b6bc274d9e9f44f7e",
-      "date": "2026-06-16",
-      "detail_error": "404 Client Error: Not Found for url: https://m.bd.bendibao.com/challenge?return=%2Fjob%2F36472.shtm&reason=rate",
-      "employment_terms": [],
-      "listing_context": "2026保定事业单位统一招聘教师类面试参考教材目录 2026-06-16 16:49 2026保定事业单位统一招聘教师类面试参考教材目录 2026-06-16 16:49",
-      "matched_terms": [
-        "事业单位招聘",
-        "招聘教师",
-        "面试"
-      ],
-      "regions": [
-        "保定市"
-      ],
-      "school_levels": [
-        "学段待核实"
-      ],
-      "school_names": [],
-      "source": "保定本地宝－事业单位招聘",
-      "source_type": "aggregator",
-      "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
-      "subjects": [],
-      "title": "2026保定事业单位统一招聘教师类面试参考教材目录 2026-06-16 16:49",
-      "url": "https://m.bd.bendibao.com/job/36472.shtm"
-    },
-    "https://m.bd.bendibao.com/job/36488.shtm": {
-      "checked_at": "2026-12-22T00:58:39",
-      "classification": "likely",
-      "content_hash": "f5a4e88be0b2ee9290f8520f4ff5dd201570e37b7e45e997d8f020ef96b05730",
-      "date": "2026-06-18",
-      "employment_terms": [],
-      "listing_context": "2026涞水县公开选聘高中教师公告 2026-06-18 13:37 2026涞水县公开选聘高中教师公告 2026-06-18 13:37",
-      "matched_terms": [
-        "事业单位人事管理条例",
-        "事业单位公开招聘",
-        "事业单位工作人员",
-        "事业单位招聘",
-        "体检",
-        "公开招聘",
-        "公开选聘",
-        "公示",
-        "办理聘用手续",
-        "报名",
-        "招聘工作人员",
-        "拟聘用",
-        "教育事业单位",
-        "校园招聘",
-        "考察",
-        "资格复审",
-        "选聘教师",
-        "递补",
-        "面试"
-      ],
-      "regions": [
-        "涞水县"
-      ],
-      "school_levels": [
-        "高中"
-      ],
-      "school_names": [
-        "取得报考岗位要求的高级中学",
-        "如期取得毕业证等内容的学校",
-        "河北祖冲之中学"
-      ],
-      "source": "保定本地宝－事业单位招聘",
-      "source_type": "aggregator",
-      "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
-      "subjects": [
-        "心理",
-        "思想政治",
-        "政治",
-        "语文"
-      ],
-      "title": "2026涞水县公开选聘高中教师公告 2026-06-18 13:37",
-      "url": "https://m.bd.bendibao.com/job/36488.shtm"
-    },
-    "https://m.bd.bendibao.com/job/36891.shtm": {
-      "checked_at": "2026-12-22T00:58:34",
-      "classification": "likely",
-      "content_hash": "3e26edfd392c3ef3da3e17ecf3bd10a96e077b8fc1672780747952b4672c566b",
-      "date": "2026-12-04",
-      "employment_terms": [],
-      "listing_context": "高阳县2026年第二次公开选聘教师公告 2026-12-04 10:16 高阳县2026年第二次公开选聘教师公告 2026-12-04 10:16",
-      "matched_terms": [
-        "事业单位公开招聘",
-        "事业单位工作人员",
-        "事业单位招聘",
-        "体检",
-        "公开招聘",
-        "公开选聘",
-        "公示",
-        "报名",
-        "招聘教师",
-        "拟聘用",
-        "校园招聘",
-        "考察",
-        "资格复审",
-        "选聘教师",
-        "递补",
-        "面试"
-      ],
-      "regions": [
-        "高阳县"
-      ],
-      "school_levels": [
-        "高中"
-      ],
-      "school_names": [
-        "为高阳一中",
-        "为高阳县职教中心",
-        "高阳一中",
-        "报考考生均须取得高级中学"
-      ],
-      "source": "保定本地宝－事业单位招聘",
-      "source_type": "aggregator",
-      "source_url": "https://m.bd.bendibao.com/job/shiyedangweizhaopin/",
-      "subjects": [
-        "思想政治",
-        "政治"
-      ],
-      "title": "高阳县2026年第二次公开选聘教师公告 2026-12-04 10:16",
-      "url": "https://m.bd.bendibao.com/job/36891.shtm"
-    },
     "https://rsj.baoding.gov.cn/sydwzp?noticeId=96#/examinee/mobileHostPage/home": {
       "api_hash": "2e78e581aa7c6e3faf1627c2d6b7c421082ec77f1ffff1deb3017343d7d99ef9",
-      "checked_at": "2026-12-22T00:56:26",
+      "checked_at": "2026-12-22T14:28:24",
       "classification": "needs_review",
       "content_hash": "2e78e581aa7c6e3faf1627c2d6b7c421082ec77f1ffff1deb3017343d7d99ef9",
       "date": "2026-09-24",
@@ -573274,7 +573098,7 @@
     },
     "https://rsj.baoding.gov.cn/sydwzp?noticeId=99#/examinee/mobileHostPage/home": {
       "api_hash": "36534a8712529d2851cb6bc95eaa5c33504f4e6f74e6d0b19aa0a4667e3b1078",
-      "checked_at": "2026-12-22T00:56:26",
+      "checked_at": "2026-12-22T14:28:24",
       "classification": "needs_review",
       "content_hash": "36534a8712529d2851cb6bc95eaa5c33504f4e6f74e6d0b19aa0a4667e3b1078",
       "date": "2026-12-10",
@@ -573858,6 +573682,7 @@
       ],
       "school_names": [],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [],
@@ -573898,6 +573723,7 @@
       ],
       "school_names": [],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [],
@@ -573940,6 +573766,7 @@
       ],
       "school_names": [],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [],
@@ -573968,6 +573795,7 @@
         "定兴县第三中学"
       ],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -573998,6 +573826,7 @@
         "定兴县第三中学"
       ],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -574028,6 +573857,7 @@
         "定兴县第三中学"
       ],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -574058,6 +573888,7 @@
         "定兴县第三中学"
       ],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -574088,6 +573919,7 @@
         "定兴县北河中学"
       ],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -574118,6 +573950,7 @@
         "定兴县北河中学"
       ],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -574148,6 +573981,7 @@
         "定兴县北河中学"
       ],
       "source": "高校人才网－保定市教育局专区",
+      "source_temporarily_unavailable": true,
       "source_type": "aggregator",
       "source_url": "https://www.gaoxiaojob.com/company/detail/30087.html",
       "subjects": [
@@ -574157,7 +573991,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298241.html"
     },
     "https://www.gaoyang.gov.cn/info_show.asp?infoid=12051": {
-      "checked_at": "2026-12-22T00:57:04",
+      "checked_at": "2026-12-22T14:29:04",
       "classification": "likely",
       "content_hash": "b81bcb1448fb21c8b62cdb093d5c292730cb36d52a7374f0f38f49b21f567f3f",
       "date": "2026-12-03",
@@ -574194,5 +574028,5 @@
       "url": "https://www.gaoyang.gov.cn/info_show.asp?infoid=12051"
     }
   },
-  "last_run": "2026-12-22T00:58:57"
+  "last_run": "2026-12-22T14:30:25"
 }
