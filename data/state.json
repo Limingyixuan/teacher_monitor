@@ -13,11 +13,15 @@
       "source": "清苑区人民政府"
     },
     {
+      "error": "430 Client Error: Unknown for url: https://www.bdfuping.gov.cn/verify430251023manu.html?token=2057622945&sign=36c121b8de514d85892d3150257c4d83&mmtype=CE-WAF-IPOFDOMAIN-MM&client_ip=3.42.157.18&backurl=%2F",
+      "source": "阜平县人民政府"
+    },
+    {
       "error": "HTTPSConnectionPool(host='rst.hebei.gov.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='rst.hebei.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "source": "河北人社网"
     },
     {
-      "error": "HTTPSConnectionPool(host='www.hebpta.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hebpta.com.cn', port=443) at 0x7f043f961150>, 'Connection to www.hebpta.com.cn timed out. (connect timeout=25)'))",
+      "error": "HTTPSConnectionPool(host='www.hebpta.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hebpta.com.cn', port=443) at 0x7fd49d75e090>, 'Connection to www.hebpta.com.cn timed out. (connect timeout=25)'))",
       "source": "河北省人事考试网"
     },
     {
@@ -573069,7 +573073,7 @@
     },
     "https://rsj.baoding.gov.cn/sydwzp?noticeId=96#/examinee/mobileHostPage/home": {
       "api_hash": "2e78e581aa7c6e3faf1627c2d6b7c421082ec77f1ffff1deb3017343d7d99ef9",
-      "checked_at": "2026-12-22T14:28:24",
+      "checked_at": "2026-12-22T23:26:48",
       "classification": "needs_review",
       "content_hash": "2e78e581aa7c6e3faf1627c2d6b7c421082ec77f1ffff1deb3017343d7d99ef9",
       "date": "2026-09-24",
@@ -573098,7 +573102,7 @@
     },
     "https://rsj.baoding.gov.cn/sydwzp?noticeId=99#/examinee/mobileHostPage/home": {
       "api_hash": "36534a8712529d2851cb6bc95eaa5c33504f4e6f74e6d0b19aa0a4667e3b1078",
-      "checked_at": "2026-12-22T14:28:24",
+      "checked_at": "2026-12-22T23:26:48",
       "classification": "needs_review",
       "content_hash": "36534a8712529d2851cb6bc95eaa5c33504f4e6f74e6d0b19aa0a4667e3b1078",
       "date": "2026-12-10",
@@ -573991,7 +573995,7 @@
       "url": "https://www.gaoxiaojob.com/job/detail/2298241.html"
     },
     "https://www.gaoyang.gov.cn/info_show.asp?infoid=12051": {
-      "checked_at": "2026-12-22T14:29:04",
+      "checked_at": "2026-12-22T23:27:24",
       "classification": "likely",
       "content_hash": "b81bcb1448fb21c8b62cdb093d5c292730cb36d52a7374f0f38f49b21f567f3f",
       "date": "2026-12-03",
@@ -574028,5 +574032,5 @@
       "url": "https://www.gaoyang.gov.cn/info_show.asp?infoid=12051"
     }
   },
-  "last_run": "2026-12-22T14:30:25"
+  "last_run": "2026-12-22T23:28:41"
 }
